@@ -1,7 +1,7 @@
 from pathlib import Path
 import yfinance as yf
 
-DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+DATA_DIR = Path(__file__).resolve().parents[2] / "data"
 INTERMEDIATE_DIR = DATA_DIR / "intermediate"
 INTERMEDIATE_DIR.mkdir(parents=True, exist_ok=True)
 

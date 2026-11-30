@@ -2,7 +2,7 @@ from pathlib import Path
 from collections import defaultdict
 import pandas as pd
 
-DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+DATA_DIR = Path(__file__).resolve().parents[2] / "data"
 INTERMEDIATE_DIR = DATA_DIR / "intermediate"
 INPUT_DIR = DATA_DIR / "GameStopSubset"
 OUTPUT_FILE = INTERMEDIATE_DIR / "reddit_daily.csv"

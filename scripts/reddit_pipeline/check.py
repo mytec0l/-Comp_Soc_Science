@@ -2,7 +2,7 @@ import os
 from pathlib import Path
 import pandas as pd
 
-DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+DATA_DIR = Path(__file__).resolve().parents[2] / "data"
 INTERMEDIATE_DIR = DATA_DIR / "intermediate"
 input_file = INTERMEDIATE_DIR / 'gamestop_dataset.csv'
 output_file = INTERMEDIATE_DIR / 'gamestop_clean.csv'

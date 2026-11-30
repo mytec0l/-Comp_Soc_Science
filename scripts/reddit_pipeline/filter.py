@@ -2,7 +2,7 @@ from pathlib import Path
 import pandas as pd
 import re
 
-DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+DATA_DIR = Path(__file__).resolve().parents[2] / "data"
 INPUT_DIR = DATA_DIR / "RedditFiltered"
 OUTPUT_DIR = DATA_DIR / "GameStopSubset"
 
