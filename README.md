@@ -50,6 +50,8 @@ directories are created as needed; `data/` is excluded from Git.
 
 ## Final research datasets
 
+**Google Drive (final datasets):** https://drive.google.com/drive/folders/1EaQChGqJW0jlMo84Ubhk6UYkENpJFRK8?usp=sharing
+
 ```sh
 python -m pip install pandas==3.0.1 numpy==2.3.5 tzdata
 python scripts/final_dataset/build_final.py
