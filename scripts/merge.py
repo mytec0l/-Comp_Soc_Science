@@ -1,8 +1,10 @@
 from pathlib import Path
 import pandas as pd
 
-INPUT_DIR = Path(r"C:\Users\Nikita\Downloads\GameStopSubset")
-OUTPUT_FILE = Path(r"C:\Users\Nikita\Downloads\gamestop_dataset.csv")
+DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+INTERMEDIATE_DIR = DATA_DIR / "intermediate"
+INPUT_DIR = DATA_DIR / "GameStopSubset"
+OUTPUT_FILE = INTERMEDIATE_DIR / "gamestop_dataset.csv"
 
 CHUNK_SIZE = 100_000
 
@@ -17,6 +19,7 @@ if not files:
     )
 
 print(f"Found {len(files)} files.")
+INTERMEDIATE_DIR.mkdir(parents=True, exist_ok=True)
 
 all_columns = []
 seen = set()

@@ -1,8 +1,11 @@
 import os
+from pathlib import Path
 import pandas as pd
 
-input_file = 'gamestop_dataset.csv'
-output_file = 'gamestop_clean.csv'
+DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+INTERMEDIATE_DIR = DATA_DIR / "intermediate"
+input_file = INTERMEDIATE_DIR / 'gamestop_dataset.csv'
+output_file = INTERMEDIATE_DIR / 'gamestop_clean.csv'
 
 df = pd.read_csv(input_file, low_memory=False)
 rows_initial = len(df)

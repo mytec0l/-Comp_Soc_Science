@@ -1,6 +1,51 @@
 # GameStop Reddit Dataset — Pipeline
 
-Three scripts turn raw Reddit dumps into a clean, analysis-ready CSV of GameStop-related activity.
+The scripts turn raw Reddit dumps into cleaned GameStop-related activity datasets and join daily activity with GME prices.
+
+## Setup and paths
+
+Install Python, pandas and yfinance (`python -m pip install pandas yfinance`), then place the original
+`RC_*.csv` and `RS_*.csv` files in `data/RedditFiltered/` inside this repository.
+CSV data is excluded from Git and must be supplied separately.
+
+Run the pipeline from the repository root:
+
+```sh
+python scripts/filter.py
+python scripts/merge.py
+python scripts/check.py
+python scripts/download_prices.py
+python scripts/merges_prices.py
+```
+
+Optionally, run `python scripts/combine.py` after filtering to produce daily
+activity statistics in `data/intermediate/reddit_daily.csv`.
+
+`download_prices.py` requires internet access. Run `notebooks/Data_analysis.ipynb`
+with the working directory set to the repository root or `notebooks/`; it reads
+the intermediate datasets. Its additional dependencies are Jupyter, NumPy,
+Matplotlib and seaborn (`python -m pip install jupyter numpy matplotlib seaborn`).
+
+All data paths are resolved relative to the script's location, independently of
+the current working directory or computer username. When running from another
+directory, specify the path to the script. The data layout is:
+
+```text
+data/
+  RedditFiltered/        # Original monthly CSV files (provide these)
+  GameStopSubset/         # Filtered CSV files and summary.csv (generated)
+  intermediate/
+    gamestop_dataset.csv  # Merged Reddit dataset
+    gamestop_clean.csv    # Cleaned Reddit dataset
+    reddit_daily.csv      # Daily Reddit statistics (UTC)
+    gme_prices.csv        # Downloaded GME prices
+    daily_reddit_gme.csv  # Daily Reddit activity joined with prices
+  final/                 # Reserved for the future final dataset
+```
+
+All five CSV files in `intermediate/` are intermediate datasets. The current
+scripts do not produce the future final dataset. Output directories are created
+as needed; `data/` is excluded from Git.
 
 ## Pipeline
 
@@ -19,6 +64,20 @@ Takes `gamestop_dataset.csv` (produced by `merge.py`) and:
 - prints summary stats (row/column counts, duplicates dropped, breakdown by type/subreddit/month, missing values)
 
 Output: `gamestop_clean.csv`.
+
+**4. `download_prices.py` — Download GME prices**
+Downloads daily adjusted OHLCV prices for November 2020 through April 2021 using
+yfinance and saves `data/intermediate/gme_prices.csv`.
+
+**5. `merges_prices.py` — Join daily Reddit activity with prices**
+Reads `gamestop_clean.csv`, groups comments and submissions by date in
+`America/New_York`, and joins them with `gme_prices.csv`. Saves calendar-day
+activity, prices, returns and a trading-day flag to
+`data/intermediate/daily_reddit_gme.csv`.
+
+**Optional: `combine.py` — Aggregate filtered Reddit files**
+Reads `data/GameStopSubset/` and saves counts, unique users and score statistics
+by UTC date to `data/intermediate/reddit_daily.csv`.
 
 ## Dataset snapshot (from the last `check.py` run)
 

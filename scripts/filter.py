@@ -2,10 +2,11 @@ from pathlib import Path
 import pandas as pd
 import re
 
-INPUT_DIR = Path(r"C:\Users\Nikita\Downloads\RedditFiltered")
-OUTPUT_DIR = Path(r"C:\Users\Nikita\Downloads\GameStopSubset")
+DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+INPUT_DIR = DATA_DIR / "RedditFiltered"
+OUTPUT_DIR = DATA_DIR / "GameStopSubset"
 
-OUTPUT_DIR.mkdir(exist_ok=True)
+OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 # Match GME, $GME, GameStop, Game Stop
 PATTERN = re.compile(r"\bGME\b|Game\s*Stop", re.IGNORECASE)
