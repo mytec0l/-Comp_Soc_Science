@@ -1,7 +1,7 @@
 ﻿sample_id,split,month,window,record_type,subreddit,record_id,parent_post_title,full_text,human_label,has_buy_hold_sell_call
-1,test,2021-02,pre_open,comment,wallstreetbets,t1_gotmc6t,"GME Megathread for Friday, February 26th, 2021","Hoping my buy order executes early in trading. I have no idea what I'm doing, but my kids love Gamestop so I like this stock!",bullish,no
+1,test,2021-02,pre_open,comment,wallstreetbets,t1_gotmc6t,"GME Megathread for Friday, February 26th, 2021","Hoping my buy order executes early in trading. I have no idea what I'm doing, but my kids love Gamestop so I like this stock!",no_expectation,no
 2,test,2020-11,pre_open,comment,wallstreetbets,t1_ge59lq5,"Daily Discussion Thread for November 30, 2020",It’s GME 🚀🚀💎🙌,bullish,no
-3,test,2021-03,pre_open,comment,gme,t1_gqf2si6,"To Melvin Crapital, Shitadel, Shitron &amp; Robbing Hood. Listen up!!! Sell all your mansions, private jets, yachts, Tolls Royces’, Rolex watches &amp; artwork. Cuz I ain’t selling for less than $1 million per share BITCHES!","Hey apes- trying to get more stonks and forgot about 2 of my former 401k accounts. My Vanguard rolled over to a traditional IRA &amp; won’t let me trade individual securities - anybody know how I can make that happen? Would love to convert that chunk of money into GME, and If it happens quick enough, a rollover from another firm into Vanguard so I can get even more without $800+ being lost to taxes and fees. That’s more shares left on the table!",bullish,no
+3,test,2021-03,pre_open,comment,gme,t1_gqf2si6,"To Melvin Crapital, Shitadel, Shitron &amp; Robbing Hood. Listen up!!! Sell all your mansions, private jets, yachts, Tolls Royces’, Rolex watches &amp; artwork. Cuz I ain’t selling for less than $1 million per share BITCHES!","Hey apes- trying to get more stonks and forgot about 2 of my former 401k accounts. My Vanguard rolled over to a traditional IRA &amp; won’t let me trade individual securities - anybody know how I can make that happen? Would love to convert that chunk of money into GME, and If it happens quick enough, a rollover from another firm into Vanguard so I can get even more without $800+ being lost to taxes and fees. That’s more shares left on the table!",no_expectation,no
 4,dev,2021-04,post_close,comment,wallstreetbets,t1_gurhetc,"GME Megathread for April 16, 2021",What's with all the corny farewells? GME ain't goin nowhere.,bullish,no
 5,test,2020-11,pre_open,submission,wallstreetbets,t3_jn8yc5,,"GME’s PSA
 
@@ -17,13 +17,13 @@ https://www.reddit.com/r/GameStop/comments/jmu8r2/psa_for_customers/?utm_source=
 6,dev,2021-03,pre_open,comment,stocks,t1_gqftq95,A 10 part series that will clearly explain what is going on with Naked Shorting in Stock Market,"They may have to bail them out, but what I and Larry are hoping to achieve is a mass movement of some sorts after the GME profits are taken to push for true decentrilastion and clarity of information in the stock market",bullish,no
 7,test,2020-11,post_close,comment,wallstreetbets,t1_gdsy0a1,"Weekend Discussion Thread for the Weekend of November 27, 2020",Could have been speculation? Kind of like guessing someone like PLTR or GME will dilute shares to raise capital suddenly. Wouldn't be surprising. Citron probably looks at taking down the memeiest stock.,bearish,no
 8,test,2020-11,pre_open,submission,wallstreetbets,t3_k3tnai,,gme up 16% premarket hope it goes to 20$ today,bullish,no
-9,test,2021-03,post_close,comment,wallstreetbets,t1_gqmz537,$RKT to the moon!!!! 🚀🚀🏀🏀,GME hype returned.,bullish,no
+9,test,2021-03,post_close,comment,wallstreetbets,t1_gqmz537,$RKT to the moon!!!! 🚀🚀🏀🏀,GME hype returned.,no_expectation,no
 10,dev,2021-01,post_close,comment,wallstreetbets,t1_gjvmjhk,"What Are Your Moves Tomorrow, January 20, 2021","Serious note for new GME guys, expect some bad days between now and squeeze. Keep cash ready for double digit dips. Sell puts and hold when you get assigned.
 
 Be ready to play the long game, the squeeze catalyst might be not until Q4 earnings in March or even Q1/Q2 with Cohen's plans in action.
 
 I see too much hype like the squeeze is absolutely coming in a few hours and that's making me worried about people bailing on a face ripping day like December 7th.",bullish,yes
-11,test,2020-12,post_close,comment,wallstreetbets,t1_ghfmk7z,GME Technical Analysis: 2 Strong and Perfectly Positioned Bull Flags 🚀🚀🚀🚀🚀🚀🚀,I hold shares and calls on GME but why are you doing crayons on daily chart..?,bullish,no
+11,test,2020-12,post_close,comment,wallstreetbets,t1_ghfmk7z,GME Technical Analysis: 2 Strong and Perfectly Positioned Bull Flags 🚀🚀🚀🚀🚀🚀🚀,I hold shares and calls on GME but why are you doing crayons on daily chart..?,no_expectation,no
 12,dev,2021-04,pre_open,submission,wallstreetbets,t3_mnc72z,,Euro Apes out in Force for GME,no_expectation,no
 13,dev,2021-02,pre_open,comment,gme,t1_gmsctn4,Daily Discussion Chat,"What do u think with this GME honestly,I’ve went all in but I’m not too good with stocks
 Should I put a sell limit on if so how much ?
@@ -35,11 +35,11 @@ https://www.reddit.com/r/GME/comments/mhqimr/if_the_futu_news_is_true_then_the_n
 
 Anyone else not buying the jump in stocks over the last few days? Unemployment numbers will continue to jump. Everything I am hearing is the state balance sheets are collapsing and I highly doubt that the multi million number is the end. Layoffs will continue well into next year as some companies expected to get back to work immediately with a vaccine but are now realizing the case count and death toll will rise. I think the whole swath of the south who are following republicans advice and are generally obese will get hit even harder than NYC on a % basis. Furthermore - Gamestop came out yesterday and said it wasn’t going to be paying its rent. This is the first large company to say this but it won’t be the only one. Many individuals are also doing the same with rent and mortgages. We haven’t even seen the tip of the iceberg. I think we have, at minimum, and additional 30% to drop in s&amp;p 500 and likely greater than 50%. I feel like I am watching the big short and we are at that point where the numbers start going bad but the prices are still going up.
 
-Psyche lol. Was browsing this subs top posts this year and found this gem https://old.reddit.com/r/stocks/comments/fpcf7r/this_is_the_blip_in_the_market_before_the_next/. QE Infinity bb YOLO QQQ.",bearish,no
+Psyche lol. Was browsing this subs top posts this year and found this gem https://old.reddit.com/r/stocks/comments/fpcf7r/this_is_the_blip_in_the_market_before_the_next/. QE Infinity bb YOLO QQQ.",no_expectation,no
 16,dev,2021-01,post_close,comment,wallstreetbets,t1_gl6rgj8,"I WANT TO BE A TRUE DEGENERATE! I HAVE $500 I CAN LOSE, WHERE DO I PUT IT TOMORROW?!",I went for AMC because GME too high for me rn but it seems AMC on the same wave as GME soon,no_expectation,no
-17,test,2021-02,post_close,comment,wallstreetbets,t1_gmwgz41,When weed stocks are rippin',Just off the gme. Should have a long time ago.,bearish,no
-18,dev,2021-04,post_close,comment,wallstreetbets,t1_gu0ar3n,Added 34 more shares today @165. Wifey thinks I only have a total of $200 invested in GME instead of 200 shares. Moon or moron I dont care. Let’s go RC! Hodl to the moon! 💎🙌🦧🍌💪🏼,"Wait until you buy 200 covered call options. Then tell your wife you have $200 in GME. Turn around and tell your wife's boyfriend ""when gme moons, you will clean the house and wash my cars for the next 200 years.""",no_expectation,no
-19,test,2021-01,post_close,comment,gme,t1_glaxh3d,Up this if your holding 🚀,I’m too poor for GME but I’m upvoting anyway. Keep holding 💎👐🏼🚀,bullish,no
+17,test,2021-02,post_close,comment,wallstreetbets,t1_gmwgz41,When weed stocks are rippin',Just off the gme. Should have a long time ago.,no_expectation,no
+18,dev,2021-04,post_close,comment,wallstreetbets,t1_gu0ar3n,Added 34 more shares today @165. Wifey thinks I only have a total of $200 invested in GME instead of 200 shares. Moon or moron I dont care. Let’s go RC! Hodl to the moon! 💎🙌🦧🍌💪🏼,"Wait until you buy 200 covered call options. Then tell your wife you have $200 in GME. Turn around and tell your wife's boyfriend ""when gme moons, you will clean the house and wash my cars for the next 200 years.""",bullish,no
+19,test,2021-01,post_close,comment,gme,t1_glaxh3d,Up this if your holding 🚀,I’m too poor for GME but I’m upvoting anyway. Keep holding 💎👐🏼🚀,bullish,yes
 20,test,2021-04,pre_open,submission,wallstreetbets,t3_mpxwo3,,I like how they blame everything on retail investors mentioning GME. The VIXX is much lower because of us? Really? What about hedge funds?,no_expectation,no
 21,test,2021-01,post_close,comment,wallstreetbets,t1_gkvfdjd,$IFMK is the next $GME,"Bro, GME is a once in a decade move. Don't equate the two",no_expectation,no
 22,test,2021-02,pre_open,comment,wallstreetbets,t1_gmkuii6,This might be the best time to inverse WSB,Yeah I think *you’re* a Melvin bot. Post history a bunch of drugs before coming here in the GME wave. I promise you you aren’t proving Jack shit to these billionaires. Have fun being a SJW. Meanwhile the rest of us are here to gamble on stupid shit.,no_expectation,no
@@ -158,7 +158,7 @@ As soon as I'm provided with answers I'll edit this thread so that there is no F
 
 Go check this thread regarding brokers and their behaviour in relation with GME https://www.reddit.com/r/stocks/comments/l8rhr3/weekend_gme_thread_homework_for_all_lets_stop/
 
-This is only my point of view. I've one year experience on eToro and trading in general, and a half-light legal background.",bullish,no
+This is only my point of view. I've one year experience on eToro and trading in general, and a half-light legal background.",bullish,yes
 32,test,2020-11,post_close,comment,wallstreetbets,t1_ge7kwms,"What Are Your Moves Tomorrow, December 01, 2020",yeah say that to my GME calls,unratable,no
 33,test,2021-04,pre_open,comment,gme,t1_gt0vtbi,Daily Discussion Chat - ⚠️ APRIL FOOLS JOKES = PERMA-BAN ⚠️,another boring day in gamestop,no_expectation,no
 34,test,2021-01,post_close,submission,gme,t3_l8605d,,Raise your hand if you intend hold GME until 700$,bullish,no
@@ -172,12 +172,12 @@ And you can count. On WSB. Waiting for you in the parking lot.",bullish,no
 PLTR recovering!",bullish,no
 37,test,2020-11,post_close,comment,wallstreetbets,t1_gbe7ttc,UPDATE: I dropped 32k on GME,"&gt;Finally, and rather amusingly, a lack of console supply is actually bullish for GME.
 
-I was somewhat with you until that.",bullish,no
-38,test,2021-04,pre_open,comment,gme,t1_gtfmkqr,Rensole was removed? BULLISH,"Eu não entendo um caralho, mas vou comprar mais GME",bullish,yes
+I was somewhat with you until that.",no_expectation,no
+38,test,2021-04,pre_open,comment,gme,t1_gtfmkqr,Rensole was removed? BULLISH,"Eu não entendo um caralho, mas vou comprar mais GME",no_expectation,no
 39,dev,2020-12,pre_open,comment,wallstreetbets,t1_ge8d9fu,Calculating what the GME price should be for shorters to get in the red,I see math... but I read was GME is going up again.,bullish,no
-40,dev,2020-12,pre_open,comment,wallstreetbets,t1_ghlordk,"Daily Discussion Thread for December 31, 2020","The big moves in Tesla in the past is because of short squeeze, imagine that happening to gme soon",no_expectation,no
-41,dev,2021-02,post_close,comment,wallstreetbets,t1_gm2vvbo,"What Are Your Moves Tomorrow, February 05, 2021",GAMESTOP FAKE SHARES: Some Reassurance DD on Why WallStreetBets Will WIN The Short Squeeze. https://youtu.be/Ex51aKg9Fqg 💎🙌🏻,unratable,no
-42,dev,2020-11,pre_open,comment,wallstreetbets,t1_ge4y1fr,"What Are Your Moves Tomorrow, November 30, 2020",I have one GME 1/22 20c. Should have bought a million more.,bullish,no
+40,dev,2020-12,pre_open,comment,wallstreetbets,t1_ghlordk,"Daily Discussion Thread for December 31, 2020","The big moves in Tesla in the past is because of short squeeze, imagine that happening to gme soon",bullish,no
+41,dev,2021-02,post_close,comment,wallstreetbets,t1_gm2vvbo,"What Are Your Moves Tomorrow, February 05, 2021",GAMESTOP FAKE SHARES: Some Reassurance DD on Why WallStreetBets Will WIN The Short Squeeze. https://youtu.be/Ex51aKg9Fqg 💎🙌🏻,bullish,no
+42,dev,2020-11,pre_open,comment,wallstreetbets,t1_ge4y1fr,"What Are Your Moves Tomorrow, November 30, 2020",I have one GME 1/22 20c. Should have bought a million more.,no_expectation,no
 43,dev,2021-04,post_close,comment,wallstreetbets,t1_gtrndzh,Considering investing in Water,"This smooth brain literally just suggested the opposite idea I had about week or two ago. Okay wrap your minds around this Gang...! Sand stocks!!!! 😃.... I know what you're all thinking... ""Who wants Sand?""...🤔... Turns out everybody wants Sand!!! 🤯
 
 I'm a full blooded Smooth Brain from the delinquent days of WSB. GME 💎🙌 | AMC 🦍
@@ -185,7 +185,7 @@ I'm a full blooded Smooth Brain from the delinquent days of WSB. GME 💎🙌 | 
 But check out a couple Sand stocks (Ex. GLW) and say that I'm not onto something 😎",no_expectation,no
 44,test,2020-12,pre_open,comment,wallstreetbets,t1_gel70on,WSB owns 5.8% of GME (GME survey update),"I have a couple hundred shares but i dont participate in this nonsense, however i am ready fo appoint cohen to the board and declare gamestop at $130 a share the new amazon of gaming",bullish,no
 45,dev,2021-01,pre_open,comment,wallstreetbets,t1_gjcfdbq,The next step we need to take as WSB. I commit 100k to whatever it is!,"GME STILL ZOOOOOOOMING TODAY, STRAP ON YOUR HELMET SOLDIER!!!!!!!!",bullish,no
-46,test,2021-02,pre_open,comment,wallstreetbets,t1_glq9ys8,"Daily Discussion Thread for February 02, 2021",GME volume is a little low...,bearish,no
+46,test,2021-02,pre_open,comment,wallstreetbets,t1_glq9ys8,"Daily Discussion Thread for February 02, 2021",GME volume is a little low...,no_expectation,no
 47,dev,2020-11,pre_open,submission,investing,t3_js3zdt,,"Buy and Hold GME?
 
 GME already skyrocketed up to 14 a month ago and now its down to 11 dollars. But after hearing some new news I was wondering if it would actually be profitable to buy and hold until next week.
@@ -198,8 +198,8 @@ Gamestop will also have the Xbox Series X and the PS5 in stock for black friday,
 
 Let me know please. Also if my thinking it flawed please let me know what about it is flawed, since I am pretty new. Thanks.",mixed_uncertain,no
 48,dev,2020-11,post_close,comment,wallstreetbets,t1_gdmnaxo,"What Are Your Moves Tomorrow, November 26, 2020",Gme earnings soon. Might have to Yolo some calls through earnings. It's it at all positive it will send it flying,bullish,no
-49,test,2020-11,pre_open,comment,stocks,t1_ge4g209,Limit Order GME,"So, just answer me this: Why do you want to own any part of gamestop? They are a brick and mortar shop who just launched some digital only consoles.",bearish,no
-50,test,2021-04,pre_open,comment,wallstreetbets,t1_gtj8w6g,"GME Megathread for April 05, 2021","Has Anyone Really Been Far Even as Decided to Use Even Go Want to do Look More Like? If so, buy GME.",bullish,yes
+49,test,2020-11,pre_open,comment,stocks,t1_ge4g209,Limit Order GME,"So, just answer me this: Why do you want to own any part of gamestop? They are a brick and mortar shop who just launched some digital only consoles.",no_expectation,no
+50,test,2021-04,pre_open,comment,wallstreetbets,t1_gtj8w6g,"GME Megathread for April 05, 2021","Has Anyone Really Been Far Even as Decided to Use Even Go Want to do Look More Like? If so, buy GME.",no_expectation,yes
 51,test,2021-03,pre_open,comment,wallstreetbets,t1_gpiljcr,How does an Australian buy GME?,Reasonably cheap for both US and Australian options ... they handle all FX conversions at a decent rate ... but I was not impressed at them manipulating GME and BBY prices with that buying halt.,no_expectation,no
 52,test,2021-02,pre_open,submission,wallstreetbets,t3_lawjla,,Revolut (UK) is out of the $GME Game.,no_expectation,no
 53,test,2021-02,post_close,submission,wallstreetbets,t3_lb836r,,Put my entire bank acct into GME; if only I had waited for the dip to drop lower before buying another share 😔🚀,bullish,no
@@ -207,24 +207,24 @@ Let me know please. Also if my thinking it flawed please let me know what about 
 55,dev,2021-04,pre_open,comment,gme,t1_gtffy7w,Just a shoutout to those putting in the hard work for us 🦍,It’s a sad day when you lose r/gme to the shills,no_expectation,no
 56,test,2021-03,pre_open,comment,gme,t1_grgsukg,Hey It's Pixel Account Suspended,"Oh no, I guess I'm going to sell my GME now.
 
-NOT",bullish,no
+NOT",no_expectation,no
 57,dev,2020-11,post_close,comment,wallstreetbets,t1_gdekqe6,"What Are Your Moves Tomorrow, November 24, 2020",Buy GME shares they’ll repay you,bullish,yes
 58,test,2020-12,pre_open,submission,wallstreetbets,t3_knliav,,At this rate reddit will hv enough ¥¥ to buyout GME. I think we’re onto something,bullish,no
 59,test,2020-12,post_close,comment,wallstreetbets,t1_gf04o4x,"What Are Your Moves Tomorrow, December 08, 2020",I love how $GME has moved from $4 to $20 and CNBC hasn’t said a single thing about it cause all of their friends have shorted the stock knowing that if they said anything they could cause the squeeze,no_expectation,no
 60,test,2021-03,pre_open,comment,wallstreetbets,t1_gqowtp3,GME question..,Yes if anytime now is best. Good consolidation here. Also smoke some weed in case you get stressed at intraday gme charts. not investment advice.,bullish,no
-61,dev,2020-12,post_close,comment,wallstreetbets,t1_ghcisx2,"What Are Your Moves Tomorrow, December 29, 2020",FDs on BABA PSTH GME buy more if it dips,bullish,yes
+61,dev,2020-12,post_close,comment,wallstreetbets,t1_ghcisx2,"What Are Your Moves Tomorrow, December 29, 2020",FDs on BABA PSTH GME buy more if it dips,no_expectation,yes
 62,test,2020-11,pre_open,comment,wallstreetbets,t1_gdfu73s,"Autists this is a call to arms: $230k student debt and $70k investment account, what investment strategy leads to fasted loan payoff? Go!",GME,unratable,no
 63,dev,2021-02,pre_open,comment,wallstreetbets,t1_glu8ze0,"What Are Your Moves Tomorrow, February 03, 2021","Enough. It’s over. Literally money to be made all over the market place and you idiots are still hooting gme amc bb to the moon
 
 Fuck off. You’ve all ruined this thread.",no_expectation,no
-64,test,2020-12,post_close,comment,wallstreetbets,t1_gf00zeo,GME will never be PLTR,I was going to move 5 k from pltr to gme now i dont know what to do,mixed_uncertain,no
+64,test,2020-12,post_close,comment,wallstreetbets,t1_gf00zeo,GME will never be PLTR,I was going to move 5 k from pltr to gme now i dont know what to do,no_expectation,no
 65,test,2020-12,post_close,comment,wallstreetbets,t1_ghnr0ej,GME YOLO year-end update — Dec 31 2020,"Why can’t you just be happy for the man? You’re just jealous.
 He’s proven to be a legend among many.
 He’s done more homework on gme than you can imagine and he’s showing the proof of a $3mil gain (that’s still printing) on a $100k investment.
 Don’t you dare try to school him!",no_expectation,no
 66,dev,2020-12,post_close,submission,options,t3_k8t1bz,,"GME Earnings Call and Put
 
-I bought a 12/11 25c and a 12/11 12.5p. Am I bound to make money either way she blows, or break even?",mixed_uncertain,no
+I bought a 12/11 25c and a 12/11 12.5p. Am I bound to make money either way she blows, or break even?",no_expectation,no
 67,test,2021-04,pre_open,submission,gme,t3_mkhhhb,,I warned about communities being shut down before the squeeze and I’m glad you all listened. It’s happening at R/GME now. HOLD UNTIL CITADEL FILES FOR BANKRUPTCY!!!,bullish,yes
 68,test,2021-02,post_close,comment,wallstreetbets,t1_gon1qn2,"GME Megathread for Wednesday, February 24th, 2021","Canada checking in, we never lost faith, numbers mean nothing unless it correlates with how many GME share u hodl",bullish,no
 69,dev,2021-04,pre_open,comment,wallstreetbets,t1_gv2mqv0,Markets are at all time highs and I still managed to lose 3200 on Friday in expired Calls with more losses upcoming Friday.,Where GME?,no_expectation,no
@@ -234,15 +234,15 @@ I bought a 12/11 25c and a 12/11 12.5p. Am I bound to make money either way she 
 73,test,2021-03,pre_open,comment,wallstreetbets,t1_gqeyafp,"GME YOLO Update: My dad still says that we're all idiots and lucky b&amp;%$&amp;s, but I told him the correct term was ""retarded""",Yeah when they made a play that was obviously retarded like gme at $300 was definitely retarded. My mom told her broker she planned on losing it all when she fomoed in,no_expectation,no
 74,dev,2021-04,pre_open,comment,wallstreetbets,t1_gu8z629,"GME Megathread for April 12, 2021",the eskimo language has 100 words for dead and they all start with GME,no_expectation,no
 75,test,2021-02,pre_open,comment,wallstreetbets,t1_got8il8,"GME Megathread Part 2 for Thursday, February 25th, 2021","You can buy the german version, just search gamestop on 212 and it will be there in Euros",no_expectation,no
-76,test,2020-12,post_close,comment,wallstreetbets,t1_ggr4d9n,Why a $150 price target for GME is realistic,I’m yoloing into GME tommorow I got Christmas to jump back in ✋🎩💎,bullish,no
-77,test,2021-02,post_close,comment,wallstreetbets,t1_glol52d,Concerns about this sub. A cult-like mentality is starting to form. And its dangerous,"Yeah, short squeezes are not common and the key is low market cap with high percentage shorted. I don’t think another GME will happen soon or possibly ever if the SEC does their job and prevents naked short selling. I’m long on AMC, so we shall see.",bearish,no
+76,test,2020-12,post_close,comment,wallstreetbets,t1_ggr4d9n,Why a $150 price target for GME is realistic,I’m yoloing into GME tommorow I got Christmas to jump back in ✋🎩💎,no_expectation,no
+77,test,2021-02,post_close,comment,wallstreetbets,t1_glol52d,Concerns about this sub. A cult-like mentality is starting to form. And its dangerous,"Yeah, short squeezes are not common and the key is low market cap with high percentage shorted. I don’t think another GME will happen soon or possibly ever if the SEC does their job and prevents naked short selling. I’m long on AMC, so we shall see.",no_expectation,no
 78,test,2021-04,post_close,comment,wallstreetbets,t1_gubpdvr,"What Are Your Moves Tomorrow, April 13, 2021",lol more than it pays to buy GME at $150,bearish,no
 79,test,2020-11,post_close,comment,wallstreetbets,t1_ge7q6kx,"What Are Your Moves Tomorrow, December 01, 2020","I saw GME at 17.30 a half hour before market opened and noped out as it continued to jump up over 18 by the bell. Glad I held back. Honestly, I think most of the money has been made who got in while it was below 10 per share. Getting in on the short squeeze hype is a good way of getting left holding the bag.",bearish,no
-80,dev,2020-12,post_close,comment,wallstreetbets,t1_gef9fma,"What Are Your Moves Tomorrow, December 03, 2020",Idk much of Gme but isnt it a dying company?,mixed_uncertain,no
+80,dev,2020-12,post_close,comment,wallstreetbets,t1_gef9fma,"What Are Your Moves Tomorrow, December 03, 2020",Idk much of Gme but isnt it a dying company?,no_expectation,no
 81,test,2021-01,post_close,comment,wallstreetbets,t1_gl05say,GME YOLO update — Jan 27 2021 --------------------------------------- guess i need 102 characters in title now,"- Get Shorty
 - Sleepless in $GME'attle
 - Last of the Shorticans",no_expectation,no
-82,dev,2020-11,post_close,comment,wallstreetbets,t1_gbe0pip,"Weekend Discussion Thread for the Weekend of November 06, 2020","GME gang here , next week is either the bread line or picking lambo color. Tune in where is deepvalue dude",bullish,no
+82,dev,2020-11,post_close,comment,wallstreetbets,t1_gbe0pip,"Weekend Discussion Thread for the Weekend of November 06, 2020","GME gang here , next week is either the bread line or picking lambo color. Tune in where is deepvalue dude",mixed_uncertain,no
 83,test,2021-02,post_close,comment,stocks,t1_glsn5nw,What $GME has taught me in 36 hours of day trading,"He acknowledges the potential but never really treated a squeeze as “the play” but just a nice side bonus. So when OP says DFV was long, according to his videos, OP was right. DFV also acknowledged that this may only be a 5-10 year play and eventually GameStop won’t be viable.",no_expectation,no
 84,dev,2021-01,pre_open,comment,wallstreetbets,t1_gkog4mc,"What Are Your Moves Tomorrow, January 25, 2021",Don't do it man. It sounds good but BB is not GME no matter how much you want to believe it is,no_expectation,no
 85,test,2021-04,post_close,comment,wallstreetbets,t1_gtnaloc,BlackBerry: How the Patent Sale could transform BB,"Amc shares have been being diluted since the beginning of this year, they use to have only 100 million shares now they have over 400 million
@@ -255,7 +255,7 @@ https://finance.yahoo.com/news/gamestop-sinks-plans-offer-3-103142581.html",no_e
 86,test,2021-04,post_close,comment,gme,t1_gvzso02,Banned from WSB for mentioning GME 😂😂 we live in a simulation this is fucked,"I know. I think OP is full of shit and got banned for just being obnoxious or something lol I am over in WSB a lot as well as here. There are literally posts about GME on their frontpage today... and people mention it here and there. They are an options trading subreddit. They just got completely flooded with like 9,000,000+ people all flooding with GME memes... seems reasonable that they wanted that shit to stop. I hate all the memes that flood this subreddit. It's fucking annoying lol",no_expectation,no
 87,test,2021-01,pre_open,comment,wallstreetbets,t1_gj7yjro,"Daily Discussion Thread for January 14, 2021",Can GME tank so I can get some cheap calls at open then moon,bullish,no
 88,test,2021-01,pre_open,comment,wallstreetbets,t1_gktj7oe,"The GME Thread Part 1 for January 26, 2021","Dude if my boss found out how much time I was devoting to the stock market everyday, he would fire my ass so fast, but it wouldn't matter because I've made more in 1 day on GME than I make in a month at work",no_expectation,no
-89,test,2020-12,pre_open,comment,wallstreetbets,t1_gf53pqs,"What Are Your Moves Tomorrow, December 09, 2020",Well GameStop will fuck me in the short term but if CRM hit $250 at any point in the next two months I’ll be j chilling. Fully see it mooning to 300 by my contract expiry though (July),bullish,no
+89,test,2020-12,pre_open,comment,wallstreetbets,t1_gf53pqs,"What Are Your Moves Tomorrow, December 09, 2020",Well GameStop will fuck me in the short term but if CRM hit $250 at any point in the next two months I’ll be j chilling. Fully see it mooning to 300 by my contract expiry though (July),bearish,no
 90,dev,2021-03,pre_open,submission,gme,t3_malwgk,,"Gme short float
 
 Hi guys
@@ -271,7 +271,7 @@ Not planning on selling offcourse newbie with 💎🤲 here
 Thanks in advance guys
 
 Edit: sorry for asking lol.... just trying to educate myself as im still very new to all this.",mixed_uncertain,no
-91,dev,2020-12,post_close,comment,wallstreetbets,t1_gf3febd,"What Are Your Moves Tomorrow, December 09, 2020","WTF, I was gonna sell my GME shares after a game of call of duty and it didn’t even last that fucking long?!",bearish,no
+91,dev,2020-12,post_close,comment,wallstreetbets,t1_gf3febd,"What Are Your Moves Tomorrow, December 09, 2020","WTF, I was gonna sell my GME shares after a game of call of duty and it didn’t even last that fucking long?!",no_expectation,no
 92,dev,2020-12,pre_open,submission,wallstreetbets,t3_kjdlco,,"‘Twas The Morning Before Christmas
 
 ‘Twas the morning before Christmas
@@ -302,7 +302,7 @@ Gamble away all your tendies!",no_expectation,no
 I heard they comin' for GME
 And I don't know how they do it but they sure do it good
 I hope they're doin' it for the squeeze",bullish,no
-94,test,2020-12,pre_open,comment,wallstreetbets,t1_ge8eezd,PLTR or GME?,"Why tf are you buying 35c 12/31 and selling after a week? Fomo. Stop trading calls until you understand what you are buying, focus on shares. I would drop everything on gme shares and not allow yourself to sell until gme hits 50",bullish,no
+94,test,2020-12,pre_open,comment,wallstreetbets,t1_ge8eezd,PLTR or GME?,"Why tf are you buying 35c 12/31 and selling after a week? Fomo. Stop trading calls until you understand what you are buying, focus on shares. I would drop everything on gme shares and not allow yourself to sell until gme hits 50",bullish,yes
 95,test,2021-02,pre_open,comment,wallstreetbets,t1_gopefmy,"Daily Discussion Thread for February 25, 2021","I'll explain it to you in layman's terms. Gme isn't worth more than $20. You have people convincing others to buy it for $100+ in the hopes of making money.
 
 Would you tell your friends to go buy a $1000 car for $20,000 so that they can resell it for 1M? What are the chances they'll be able to actually sell the car to some idiot for 1m..its much more likely they'll lose 19k. It's like playing roulette. Most will lose. A select few will make money. Most noobs won't make any money and are likely to lose it all. The ones that make money are going to be experienced traders that are telling you to buy while they dump their shares. Be careful out there.",bearish,no
@@ -310,14 +310,14 @@ Would you tell your friends to go buy a $1000 car for $20,000 so that they can r
 
 It was a strong day for GME. Period.",no_expectation,no
 97,test,2020-11,post_close,comment,wallstreetbets,t1_gdtvbt0,"Jacking off to $293k gain in a week, thankful to GME gang and all the retarded PS5 buying!","gamestop is not the only one selling consoles, they don't even get much stock.",no_expectation,no
-98,dev,2021-01,post_close,submission,wallstreetbets,t3_l7fzua,,FULL INTERVIEW Robinhood CEO after shutting down GME (GameStop) trading,unratable,no
+98,dev,2021-01,post_close,submission,wallstreetbets,t3_l7fzua,,FULL INTERVIEW Robinhood CEO after shutting down GME (GameStop) trading,no_expectation,no
 99,dev,2020-11,post_close,submission,wallstreetbets,t3_k45hxk,,GME to the moon!!! I’ve been buying and holding for a year. The time is soon.,bullish,no
 100,test,2020-12,pre_open,comment,wallstreetbets,t1_ggs7qza,"What Are Your Moves Tomorrow, December 23, 2020",JD has like 3x more volume right now in premarket than GME and is still holding a sweet gain,no_expectation,no
 101,test,2021-04,post_close,comment,wallstreetbets,t1_gtr2nnm,GameStop Stock Mania Is Making Its Turnaround Possible,"With a headline like that I immediately thought of ""what you going to HF when Gamestop Mania runs wild""",no_expectation,no
-102,dev,2021-02,post_close,comment,wallstreetbets,t1_gm1i674,LIKE THIS FUCKING POST IF YOU'RE STILL HOLDING 💎🙌,"I'm still holding. A lot of regret hits me especially when I wanted to sell at $450. I'm down $2000 from 9 shares of GME at $270 avg cost. It's all good, we were a part of history and I'll hold for a long time and use them to offset my gains eventually. There's still ways to play that we can all win. Just have 💎🖐️ and don't get too emotional. I cried a few times and it sucks. Losing sucks. But I learned: what a short sell is, a naked short, squeeze, market manipulation, what apps not to use and most importantly I learned I can hold no matter the emotional feeling I have about a stock. I'm 25 and with these lessons im so far ahead of so many people my age and older. Even if Evey person on this reddit is my age, we're still such a small percentage of people who learned valuable lessons through this time. Being rich is a mindset not a number. 🚀🚀🚀🚀",no_expectation,no
+102,dev,2021-02,post_close,comment,wallstreetbets,t1_gm1i674,LIKE THIS FUCKING POST IF YOU'RE STILL HOLDING 💎🙌,"I'm still holding. A lot of regret hits me especially when I wanted to sell at $450. I'm down $2000 from 9 shares of GME at $270 avg cost. It's all good, we were a part of history and I'll hold for a long time and use them to offset my gains eventually. There's still ways to play that we can all win. Just have 💎🖐️ and don't get too emotional. I cried a few times and it sucks. Losing sucks. But I learned: what a short sell is, a naked short, squeeze, market manipulation, what apps not to use and most importantly I learned I can hold no matter the emotional feeling I have about a stock. I'm 25 and with these lessons im so far ahead of so many people my age and older. Even if Evey person on this reddit is my age, we're still such a small percentage of people who learned valuable lessons through this time. Being rich is a mindset not a number. 🚀🚀🚀🚀",no_expectation,yes
 103,test,2021-02,post_close,submission,wallstreetbets,t3_lba7yx,,Here's a nifty little trick to check for when $GME goes through the roof,bullish,no
 104,test,2021-01,post_close,comment,wallstreetbets,t1_gl0be1i,Me selling all my NOK and AMC to buy GME,"We’re going all in on NOK next after the GME bubble. I missed out on GME, I’m not missing out on NOK. I’m going to pay off my fucking mortgage, truck, and credit card debt because of you retards.",bearish,no
-105,dev,2021-01,pre_open,comment,wallstreetbets,t1_gl2q32t,"Daily Discussion Thread for January 28, 2021",IF $AAL PULLS A $GME I WILL BE u/RichAsFuckk,bullish,no
+105,dev,2021-01,pre_open,comment,wallstreetbets,t1_gl2q32t,"Daily Discussion Thread for January 28, 2021",IF $AAL PULLS A $GME I WILL BE u/RichAsFuckk,no_expectation,no
 106,test,2021-02,pre_open,comment,wallstreetbets,t1_gmkads9,"Saving Private WoooooG. I'm still down here in the NYSE trenches with a $700k loss. The Hedge Funds blew off my legs, but at least I still have my diamond hands. Y'all still coming for me right?","GME IS A TECHNOLOGY COMPANY, I ONLY INVEST FOR LONG TERM",no_expectation,no
 107,dev,2021-04,pre_open,submission,gme,t3_mlad53,,"Well, ima unsub from this subreddit with this post, going to r/superstonk
 
@@ -327,7 +327,7 @@ Oh and also, fuck you. Nothing will make me sell my GME, I am dead poor, what do
 108,test,2021-03,post_close,comment,gme,t1_gs4ieg5,"Today, many index ETFs were shorted to push GME down and give MSM a ""news narrative"". Expect more duckery for people to paperhand. This is not a financial analysis or investment advice.","So if they shorted the entire Russell 2000 fund to bring down gme price, doesnt that mean that we will moon even bigger once they have to cover?? Should we start booking trips to mars next?",bullish,no
 109,dev,2021-01,pre_open,submission,wallstreetbets,t3_l65jml,,Decided to purchase my first stocks. GME to the moon 🚀,bullish,no
 110,dev,2021-03,post_close,submission,gme,t3_m3z78t,,"Short squeezes aren’t always brief market events! TSLA was $443 in Jan 2020. Today? $3465. Short sellers lost $40B just in 2020 alone. Let that sink in! The DD on GME is rock solid, and the squeeze will likely be orders of magnitude more powerful than anything we’ve ever seen before! 🚀🤑💰",bullish,no
-111,test,2021-01,pre_open,comment,wallstreetbets,t1_gkxp76t,"What Are Your Moves Tomorrow, January 27, 2021",What does this mean???? Sell gme asap?,mixed_uncertain,no
+111,test,2021-01,pre_open,comment,wallstreetbets,t1_gkxp76t,"What Are Your Moves Tomorrow, January 27, 2021",What does this mean???? Sell gme asap?,no_expectation,no
 112,test,2021-02,post_close,comment,wallstreetbets,t1_gm1zc4x,"What Are Your Moves Tomorrow, February 05, 2021","Wait, wallstreetbets is not about GME anymore ? short attention span, no pun intended",no_expectation,no
 113,test,2020-11,post_close,comment,wallstreetbets,t1_gdlmu8w,"What Are Your Moves Tomorrow, November 26, 2020","Gaming is a blue ocean market and GME doesn't really need to be the next amazon of gaming, they just need to get sustainably profitable and the stock would move to $20 easily.",bullish,no
 114,test,2021-03,pre_open,comment,gme,t1_grwh8ti,Hear me out...what if GameStop acquired some weed company like tilray and becomes a dispensary too. Then open next Next gen arcades along with their store. Like Dave and Busters. Massive stores you never want to leave. They would truly be unstoppable. They would ascend to immortality.,"With integrated hotel, apartment-block and senior home.
@@ -342,12 +342,12 @@ All electronics are a pain in the ass to buy right now.",no_expectation,no
 116,test,2021-01,pre_open,comment,stocks,t1_gl27xot,"r/Stocks Daily Discussion Wednesday - Jan 27, 2021","For GME it’s not a meme, it’s very real. The hedge funds that massively fucked up on this have to BUY shares to cover their shorts. This is only going to drive the price up. Don’t quote me on the number but I’m hearing it will take them ~2 full days worth of trading to cover all of their shorts once the calls come in and the big ones haven’t even started yet. They are having to wait/use scare tactics to get us plebs to panic sell and drive the price down in order to save as much money as they can. This isn’t financial advice though this is just what my smooth brain understands",bullish,no
 117,test,2020-11,post_close,comment,wallstreetbets,t1_ge7sqpf,"What Are Your Moves Tomorrow, December 01, 2020",GME tm?,no_expectation,no
 118,dev,2021-04,post_close,comment,gme,t1_gurh4tq,"🚨Blowing my diamond whistle- As a highly visible poster here, I want my apes to know. I have been offered money to post non-GME content in our stock subs. Beware everything you read until MOASS, no matter who is the OP!🚨",How unsurprising that this coincides with WSB getting rid of the GME Megathread,no_expectation,no
-119,test,2020-12,pre_open,comment,wallstreetbets,t1_gekhade,DD for the $GME Tribe (you $PLTR weirdos are welcome to listen in too),"Gotta buy before earnings, about a week or two ahead, then sell before they release earnings. Today was a good day. If GME is down or flat tomorrow, tomorrow is good too",bullish,no
+119,test,2020-12,pre_open,comment,wallstreetbets,t1_gekhade,DD for the $GME Tribe (you $PLTR weirdos are welcome to listen in too),"Gotta buy before earnings, about a week or two ahead, then sell before they release earnings. Today was a good day. If GME is down or flat tomorrow, tomorrow is good too",bullish,yes
 120,test,2021-03,pre_open,comment,gme,t1_gr7tjpx,This user's account got banned for this DD - [reposting because their account got deleted],"The SEC already laid out the road.
 Probably a highspeed one.
 
 https://www.reddit.com/r/GME/comments/lshpuj/25th_feb_breaking_news_sec_reduces_fee_for/",unratable,no
-121,dev,2020-11,pre_open,comment,wallstreetbets,t1_ge4qlom,"What Are Your Moves Tomorrow, November 30, 2020",Time to take profit on 25% of my deep ITM PLTR leaps and put it into GME/APHA,bullish,no
+121,dev,2020-11,pre_open,comment,wallstreetbets,t1_ge4qlom,"What Are Your Moves Tomorrow, November 30, 2020",Time to take profit on 25% of my deep ITM PLTR leaps and put it into GME/APHA,no_expectation,no
 122,dev,2020-11,pre_open,comment,wallstreetbets,t1_gb47n05,Stocks go brrrr,Amd and Gme looking great!,bullish,no
 123,dev,2021-01,pre_open,comment,wallstreetbets,t1_gjxtfar,"Daily Discussion Thread for January 20, 2021","I think there's more people cry/asking for a GME thread than actual gme autists. You people see one comment and it's ""OmG tHeY r EbrYwaRe""",no_expectation,no
 124,test,2021-02,pre_open,submission,gme,t3_lic15g,,"GameStop SEC SC13G/A Filed for Rule 13-D1B
@@ -361,9 +361,9 @@ Edit: clarification",no_expectation,no
 126,dev,2021-04,pre_open,comment,wallstreetbets,t1_guca7ej,"GME Megathread for April 12, 2021",GME $171 today,no_expectation,no
 127,test,2021-03,post_close,comment,wallstreetbets,t1_gruv0ai,"GME Megathread for March 22, 2021","I just had an alert go off which can only be triggered by GME &gt; $300
 
-https://i.imgur.com/uRZs1PD.jpg",bullish,no
-128,test,2020-12,pre_open,comment,wallstreetbets,t1_ge8doe2,"What Are Your Moves Tomorrow, December 01, 2020",Gme April 30c,bearish,no
-129,test,2021-04,pre_open,comment,wallstreetbets,t1_gtfco61,"What Are Your Moves Tomorrow, April 05, 2021","We ride together, we die together. Bad boys for life. GameStop apes forever",bullish,no
+https://i.imgur.com/uRZs1PD.jpg",no_expectation,no
+128,test,2020-12,pre_open,comment,wallstreetbets,t1_ge8doe2,"What Are Your Moves Tomorrow, December 01, 2020",Gme April 30c,no_expectation,no
+129,test,2021-04,pre_open,comment,wallstreetbets,t1_gtfco61,"What Are Your Moves Tomorrow, April 05, 2021","We ride together, we die together. Bad boys for life. GameStop apes forever",no_expectation,no
 130,dev,2020-11,post_close,comment,wallstreetbets,t1_ge6s8wy,"Daily Discussion Thread for November 30, 2020",GME bulls: they got us in the first half ngl,no_expectation,no
 131,test,2021-03,post_close,comment,wallstreetbets,t1_gqingmt,"What Are Your Moves Tomorrow, March 11, 2021",Currently trying to save a few bucks to get on that rocket ship but it's hard to not keep buying GME...,bullish,no
 132,dev,2021-04,pre_open,comment,wallstreetbets,t1_gv2myp7,"Daily Discussion Thread for April 19, 2021",lol i honestly don't care i have GME and i have a bunch of other shit too and i don't really downvote unless ppl are like fucking assholes lol but like for you man you can all of em,no_expectation,no
@@ -389,13 +389,13 @@ Currently I'm really invested and long on PLTR (mix of shares and calls for 1/20
 
 Some longer (later 2021 and 2022) safe investments would be stocks that have been beaten up by COVID. Stuff like: AAL, UAL, PK, CNK, and other travel/hotel/retail stocks. Again, this is all based on your time frame.",bullish,no
 136,test,2021-01,pre_open,submission,wallstreetbets,t3_l6x2jb,,$GME $AMC $BB $NOK,no_expectation,no
-137,dev,2021-02,post_close,comment,wallstreetbets,t1_glohng6,"What Are Your Moves Tomorrow, February 02, 2021","No silver, it’s a distraction From GME",bullish,no
+137,dev,2021-02,post_close,comment,wallstreetbets,t1_glohng6,"What Are Your Moves Tomorrow, February 02, 2021","No silver, it’s a distraction From GME",no_expectation,no
 138,dev,2021-02,post_close,comment,wallstreetbets,t1_gm1m1rk,Message to those who have sold or are thinking about selling.,Sucking this mothercock in my 2021 hellcat that I am buying w GME and AMC tendies,bullish,no
 139,dev,2021-03,post_close,comment,gme,t1_gr6k3mr,This ape explains Delta and how a negative delta is a once in 100 year phenomenon,"You should give the text a try yourself. Don't depend on others; others are just as likely to make mistakes as you are. (Try sorting by Controversial under some DDs.)
 
 Trust me, this text is fairly approachable and extremely well-written (thank you u/animasoul !). The OP explains it better, but beta simply refers to correlated movements with the market average. It's readily apparent on any charts if you compare GME with a major index, zoom out to a month (although even on a daily basis it's apparent).
 
-Negative beta, mirroring the market (and thus the economy), should not be happening.",bullish,no
+Negative beta, mirroring the market (and thus the economy), should not be happening.",no_expectation,no
 140,test,2021-02,post_close,comment,wallstreetbets,t1_gmqxv98,Weed about to make me a millionaire in 2021 🌳🚀🌳🚀🌳🚀,Still lamenting my gme losses.,no_expectation,no
 141,dev,2020-12,pre_open,comment,wallstreetbets,t1_ggvxkjk,"What Are Your Moves Tomorrow, December 24, 2020",wtf no premarket for GME,no_expectation,no
 142,dev,2021-03,post_close,comment,wallstreetbets,t1_grah998,"What Are Your Moves Tomorrow, March 18, 2021","Honestly, at this point I don’t even care if GME hits $100k per share. I’m bored and will enjoy playing with my money in another part of the casino.",no_expectation,no
@@ -416,15 +416,15 @@ Take this opportunity by the balls and never let go. 🚀🚀🚀🚀🚀🚀
 
 USE YOUR 💎🙌
 
-THIS POST IS COPYPASTA APPROVED. SPREAD IT",bullish,no
+THIS POST IS COPYPASTA APPROVED. SPREAD IT",bullish,yes
 145,dev,2021-03,pre_open,comment,wallstreetbets,t1_gprtoej,"GME Megathread for March 05, 2021","If GME moons today, I will drink my own $CUM.
 
 Edit: adding my definition of mooning, assuming the distance between earth and moon is 238,900 miles at time of moon, and each mile=$1, then price per share will be $238,900.",bullish,no
-146,dev,2020-12,pre_open,comment,wallstreetbets,t1_gh9rztf,"What Are Your Moves Tomorrow, December 28, 2020",I had to buy shifty gifts for Christmas cause all my money is in GME,bullish,no
+146,dev,2020-12,pre_open,comment,wallstreetbets,t1_gh9rztf,"What Are Your Moves Tomorrow, December 28, 2020",I had to buy shifty gifts for Christmas cause all my money is in GME,no_expectation,no
 147,dev,2020-11,pre_open,comment,wallstreetbets,t1_ge5dgwo,"Daily Discussion Thread for November 30, 2020",Swinging GME?,no_expectation,no
 148,dev,2021-01,post_close,submission,wallstreetbets,t3_l78uun,,Hmm large put volume the day before stock is restricted??? Manipulation right in front of own fucking eyes. Hold GME🚀🚀🚀,bullish,yes
-149,dev,2021-01,post_close,comment,wallstreetbets,t1_gl0ys0q,Where do we go from here and who is going to step up to help us?,I can't wait to buy more GME tomorrow morning. I like that stonk!,bullish,no
-150,dev,2020-12,post_close,comment,wallstreetbets,t1_ggxj5om,"Daily Discussion Thread for December 24, 2020",How can I take a loan out like that for Gme,bullish,no
+149,dev,2021-01,post_close,comment,wallstreetbets,t1_gl0ys0q,Where do we go from here and who is going to step up to help us?,I can't wait to buy more GME tomorrow morning. I like that stonk!,no_expectation,no
+150,dev,2020-12,post_close,comment,wallstreetbets,t1_ggxj5om,"Daily Discussion Thread for December 24, 2020",How can I take a loan out like that for Gme,no_expectation,no
 151,test,2021-04,pre_open,comment,gme,t1_gtjab3c,Surprisingly neutral article on MarketWatch acknowledges GME is the battleground for Hedge Fudge shorties and retailers.,"The article missess index funds completely. There's a good chance of GME joining Russell 1000 this summer, which will create index fund squeeze because index funds must buy and so few holders are selling.
 
 That might be enough to boost GME to SP500 if they manage to make some profit.",bullish,no
@@ -437,11 +437,11 @@ DFV's last tweet created more FOMO + Gamestop's new 8-k &gt; shares available to
 &amp;#x200B;
 
 I think today is a huge green candle day.",bullish,no
-153,test,2021-03,pre_open,comment,wallstreetbets,t1_gprwdjc,"Silver failed, so is CNBC trying to redirect GME investors into buying sand? Here’s their article on a sand shortage.",Okay that’s actually interesting. Still not selling my GME shares though. Do you have a link to any sources on the sand shortage?,mixed_uncertain,no
+153,test,2021-03,pre_open,comment,wallstreetbets,t1_gprwdjc,"Silver failed, so is CNBC trying to redirect GME investors into buying sand? Here’s their article on a sand shortage.",Okay that’s actually interesting. Still not selling my GME shares though. Do you have a link to any sources on the sand shortage?,no_expectation,no
 154,test,2021-01,pre_open,comment,wallstreetbets,t1_gl7vyyl,We need to talk about NOK,"NOK is also one of the market leaders in 5G, and 27 Jan they told everyone they have new tech that will trump 5G. If they get picked for the US 5G contracts (which is already happening, even NASA hired them to do it on the moon) then NOK wins.
 
 None of this applies to BB. BB is more of a short squeeze (much less so than GME tho)",no_expectation,no
-155,dev,2021-01,post_close,comment,wallstreetbets,t1_gkwgt2q,$GM YOLO - $550K ($350K OPTIONS + $200K STOCK) SEND IT EV LOvERS!,I sold my gm stock to get gme. No ragrets,bullish,no
+155,dev,2021-01,post_close,comment,wallstreetbets,t1_gkwgt2q,$GM YOLO - $550K ($350K OPTIONS + $200K STOCK) SEND IT EV LOvERS!,I sold my gm stock to get gme. No ragrets,no_expectation,no
 156,test,2021-03,pre_open,submission,gme,t3_m1vcea,,Another great ride and we haven't even started. My 12 year companion sold to buy GME back in Jan. God knows I love this stock. 🚀🚀🚀,bullish,no
 157,test,2020-12,post_close,submission,stockmarket,t3_kj1i90,,"Significant Activist Hedge Fund Activity (Last 7 Days)
 
@@ -571,19 +571,19 @@ Date|Form|Company|Investor|Shares|Ownership|Change
 12&amp;#8209;16|13D/A|[DMRC / Digimarc Corp.](https://fintel.io/so/us/dmrc)|[TCM Strategic Partners L.P.](https://fintel.io/i/tcm-strategic-partners-l-p)| 3,746,786|22.7%|36.75
 12&amp;#8209;16|13D/A|[VNET / 21Vianet Group, Inc.](https://fintel.io/so/us/vnet)|[Kingsoft Corp Ltd](https://fintel.io/i/kingsoft-corp)| 4,363,639|0.7%|
 
-Source: [Fintel.io/activists](https://fintel.io/activists)",unratable,no
+Source: [Fintel.io/activists](https://fintel.io/activists)",no_expectation,no
 158,dev,2021-04,post_close,comment,gme,t1_gvdl9by,This mfker at it again lol! He has that type of long ass face that you just wanna uppercut the shit out of it 👊👊..,"I posted about this on another similar thread: Here is Sherman’s original compensation agreement from 2019 - https://www.sec.gov/Archives/edgar/data/1326380/000132638019000030/ex101georgeshermanemployme.htm He received an equity package of $10.5 million in GameStop stock at the time. GME was less than $9/share at the time. Those shares are worth about $184 million now if he received and kept all of them. He only forfeited his performance bonus shares, and still has 1,389,848 shares according to this filing: https://gamestop.gcs-web.com/node/18836/html
 
 Edit: link to filing didn’t copy correctly when I pasted",no_expectation,no
 159,test,2021-01,pre_open,submission,gme,t3_l6vhli,,I only have 5 shares of GME at $95.00 but I am so proud to be part of this moment of history 🤘🚀🚀🚀,bullish,no
 160,dev,2021-04,post_close,comment,wallstreetbets,t1_gtlx9mn,"What Are Your Moves Tomorrow, April 07, 2021","GME mega is so sad now 🤣 volume falling off a cliff, absolutely anemic price action, short squeeze completely off the table and yet these poors still think they are going to get rich off it",bearish,no
-161,test,2021-01,pre_open,comment,wallstreetbets,t1_gktjs6j,"Daily Discussion Thread for January 26, 2021",GME then NOK/BB/PLTR,bullish,no
-162,test,2021-04,post_close,comment,wallstreetbets,t1_gujyck4,"GameStop forfeits over 587,000 shares from CEO for not meeting targets",burn those GME tokens!,bullish,no
+161,test,2021-01,pre_open,comment,wallstreetbets,t1_gktjs6j,"Daily Discussion Thread for January 26, 2021",GME then NOK/BB/PLTR,no_expectation,no
+162,test,2021-04,post_close,comment,wallstreetbets,t1_gujyck4,"GameStop forfeits over 587,000 shares from CEO for not meeting targets",burn those GME tokens!,no_expectation,no
 163,test,2021-03,post_close,comment,wallstreetbets,t1_gr2hh2c,"As promised, I have sold everything (minus a bit of my NIO stake) and put it all into GME. 2050 shares, and I only got a couple hundred bucks of useable cash left in this portfolio now.","BEWARE $GME Option Premium Manipulation
 
 I bought a $0.60 put today at MAR 19 a $60 strike price. Around noon when I bought it the underlying security price was $250. When it dipped below $230, the put was valued less than it was at noon. It should be the other way around and should have been valued at $1.18. This was only over the course of 3 hours so very little theta passed. After $GME hit $220 did the put finally register a $10 gain per contract. This is obvious fuckery.",no_expectation,no
 164,test,2021-03,post_close,comment,gme,t1_gqn3fn8,260.00 down 5.00 0.00 after hours. Odd that it all ended with no change,Was yours off today? My chart all day said I was up like 60$ but my gme chart said I was down 5...my Rh account only has gme and 2 other that were up only a couple dollars. Right at 4pm my overall chart adjusted to say I was down a bunch. Now in AH my gme is even and my chart says I’m down a large amount that doesn’t add up either,no_expectation,no
-165,dev,2021-02,post_close,comment,wallstreetbets,t1_gmvav45,$ACB DD,I bought at $10.51 but decided to sell it for a few hundred bucks profit in order to by $gme at $320.......................…................................. I hate me,bullish,no
+165,dev,2021-02,post_close,comment,wallstreetbets,t1_gmvav45,$ACB DD,I bought at $10.51 but decided to sell it for a few hundred bucks profit in order to by $gme at $320.......................…................................. I hate me,no_expectation,no
 166,test,2021-03,post_close,comment,gme,t1_gqmz1mg,Check this out. Melvin is literally begging us to stop 🤣,"So....she's saying we have a chance???
 
 Sweet. I mean, I don' t even know what she's so worked up about. I like the company, so I bought some stock. But it sounds like she's saying you can't buy stock in Gamestop, it's just wrong. I only have a few shares, so maybe she should speak with Blackrock, they have millions of the things...",no_expectation,no
@@ -594,11 +594,11 @@ Sweet. I mean, I don' t even know what she's so worked up about. I like the comp
 What’s up, smooth brains! So I just recently transferred my RH account to Fidelity and it got pretty fucked. They sent stocks that I no longer had a position in and didn’t transfer a few stocks that I did. This has created a deficit on my deactivated RH account due to negative shares that I no longer owned. Could anyone help with this cause I’m not sure how to fix it. Also GME 🚀🚀",bullish,no
 170,test,2021-04,pre_open,comment,wallstreetbets,t1_gvj68nu,"Decided to start selling GME puts, here's how the first 2 weeks went","Yeah, I posted in the daily thread today that I bought more GME today and would buy more tomorrow if it went lower. Instantly downvoted. I think they are just pissed because my cost average is so low.
 
-This sub is fucked now but the other ones are fucked too in their own way.",bullish,no
+This sub is fucked now but the other ones are fucked too in their own way.",no_expectation,no
 171,dev,2021-04,pre_open,comment,wallstreetbets,t1_gtfnkdy,"What Are Your Moves Tomorrow, April 05, 2021",Hold GME and all in with the rest on VIACA for YOLO!!!🚀🚀,bullish,yes
 172,dev,2021-03,pre_open,comment,gme,t1_grbmbfb,"HE IS SAYING WHAT WE ARE SAYING: ""FTD are 'covered' with borrowed shares, and these are 'covered' with other borrowed shares, and so on."" Finally we are hearing some good questions and some GOOD answers today","I didn't know this, I just buy and HODL GME with 💎🙌
 
-I don't read the news much",bullish,no
+I don't read the news much",no_expectation,no
 173,test,2021-04,post_close,submission,gme,t3_mx9ei4,,"2021 Proxy Website is FUD!
 
 This is a very clever bit of FUD. The first time the proxy link is posted, it's to the actual GME website but it's ""accidentally"" the old 2020 proxy. Then they list the 2021 link like they're doing you a favor. Look at the link address! It's not the Gamestop website. It's to an IT services company.
@@ -616,9 +616,9 @@ In addition, there’s been quite a few posts about how people have already rece
 Like I said, don’t believe anything else except the proxy materials you get.",no_expectation,no
 174,test,2021-01,pre_open,comment,wallstreetbets,t1_gl1zy3r,EPSTEIN SHENANIGANS ALL OVER AGAIN,So how retarded would I be to take a cash advance from my credit card to put on gme? Worth? I've already got 1300 in this but I want as much return as possible,mixed_uncertain,no
 175,dev,2021-03,post_close,comment,gme,t1_grjg1uf,This PAPA APE just send $461 at our local Gamestop store to help the next EARNING Report coming up. Also waiting to buy an Xbox series X and a PS5 once they become available. I wont buy anywhere else. Also dropped 6k today with our stimmy check. Lets gooooo.,Did you get the GameStop special edition Pokémon card? I was trying to post it but my account age is too low.,no_expectation,no
-176,dev,2021-01,pre_open,comment,wallstreetbets,t1_gkop3v5,Are there no more calls available for GME on Robinhood?,I'm retarded and new to trading. Is the strike price the price that I buy them at? I cant to put a call option for GME and sell at $100 a share and dont know how. I want to Yolo a nice little 10k,mixed_uncertain,no
-177,dev,2021-03,post_close,comment,wallstreetbets,t1_gr2pxnq,"GME Megathread for March 15, 2021",shows resigning 3/26 read: [link](https://news.gamestop.com/news-releases/news-release-details/gamestop-announces-resignation-cfo-and-succession-plan-support),unratable,no
-178,dev,2020-11,post_close,comment,wallstreetbets,t1_gddp0tv,"What Are Your Moves Tomorrow, November 24, 2020","My GME January calls are up 63% and shares up 24%, am I going to sell? NO",bullish,no
+176,dev,2021-01,pre_open,comment,wallstreetbets,t1_gkop3v5,Are there no more calls available for GME on Robinhood?,I'm retarded and new to trading. Is the strike price the price that I buy them at? I cant to put a call option for GME and sell at $100 a share and dont know how. I want to Yolo a nice little 10k,no_expectation,no
+177,dev,2021-03,post_close,comment,wallstreetbets,t1_gr2pxnq,"GME Megathread for March 15, 2021",shows resigning 3/26 read: [link](https://news.gamestop.com/news-releases/news-release-details/gamestop-announces-resignation-cfo-and-succession-plan-support),no_expectation,no
+178,dev,2020-11,post_close,comment,wallstreetbets,t1_gddp0tv,"What Are Your Moves Tomorrow, November 24, 2020","My GME January calls are up 63% and shares up 24%, am I going to sell? NO",no_expectation,no
 179,dev,2020-12,pre_open,submission,wallstreetbets,t3_kirqz6,,Asked my junior advisor what she thinks about GME. Her technical analysis is on point.,unratable,no
 180,test,2021-03,post_close,submission,gme,t3_mbsywy,,"History in the making on cnbc today
 
@@ -632,7 +632,7 @@ GME 69420.00 confirmed",bullish,no
 I wouldn't even start to compare them.
 That's on the same level as comparing blockbuster with Gme.",no_expectation,no
 184,test,2021-04,post_close,comment,wallstreetbets,t1_guaz1r2,"GME Megathread for April 12, 2021",Petition to elect DFV as GME CEO 🚀 🚀 🚀,bullish,no
-185,dev,2021-01,post_close,comment,wallstreetbets,t1_gl08fco,How can I join in on the fun?,GME AND HOLD!,bullish,yes
+185,dev,2021-01,post_close,comment,wallstreetbets,t1_gl08fco,How can I join in on the fun?,GME AND HOLD!,no_expectation,yes
 186,test,2020-11,post_close,submission,wallstreetbets,t3_k496kh,,GME is a go for launch!,bullish,no
 187,test,2021-01,post_close,comment,wallstreetbets,t1_glaolf9,GME Afternoon Pajama Party Megathread,From the beginning this was about way more than gme,no_expectation,no
 188,dev,2021-02,post_close,comment,wallstreetbets,t1_gmv2b55,Palantards - taking out the trash,Lol I know I didn’t join until like 20$ per share. I’m riding but I’m tryna take off on that real rocket ship like u guys did got shares and been holding 50$ pltr leaps for months since before I bought gme. I love the stonk 🚀🚀🚀😂😂😂💎💎💎,bullish,no
@@ -653,12 +653,12 @@ Complaining about their revenue during a pandemic (the majority of sales still c
 Merry X-Mas retards. **💎🙌**
 
 **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀** **🚀**",bullish,no
-194,dev,2021-02,post_close,comment,wallstreetbets,t1_gomtiuh,"GME Megathread for Wednesday, February 24th, 2021",Im buzzed too! Cant stop wont Gamestop!,bullish,no
+194,dev,2021-02,post_close,comment,wallstreetbets,t1_gomtiuh,"GME Megathread for Wednesday, February 24th, 2021",Im buzzed too! Cant stop wont Gamestop!,no_expectation,no
 195,dev,2020-11,pre_open,comment,wallstreetbets,t1_gb3k553,"What Are Your Moves Tomorrow, November 04, 2020",GME is letting employees win extra hours to work off TikTok...sounds bullish,no_expectation,no
 196,test,2020-11,post_close,submission,wallstreetbets,t3_k47a0u,,"NKLA Puts, GME, ACB, HEXO Calls, SNDL Commons",no_expectation,no
 197,test,2021-01,post_close,comment,wallstreetbets,t1_gks89nk,GME Megathread Part 2,"https://shortsqueeze.com//shortinterest/stock/term2.php?s=GME
 
-This is the best I’ve found, shows short though so it works.",unratable,no
+This is the best I’ve found, shows short though so it works.",no_expectation,no
 198,dev,2021-01,pre_open,comment,wallstreetbets,t1_gl2mmch,They're trying to say this was all done by 'Nazis' now...,"**Today is about more than gains. Today we fight oppression. We fight for the 99%. Fight for brothers with paper hands, we welcome you back. Fight for those who have fallen. This is our time. TODAY GME TAKES OFF 🚀🚀🚀**",bullish,no
 199,test,2020-11,pre_open,comment,wallstreetbets,t1_gdrgisk,"Daily Discussion Thread for November 27, 2020",Hell no. When’s the last time you’ve even seen a GameStop or been on their website.,no_expectation,no
 200,dev,2021-03,pre_open,submission,gme,t3_m67ien,,All GME retail investors right now,unratable,no
@@ -670,8 +670,8 @@ Actually i should have sold. I trust gme and gme is already covering my Nio loss
 204,dev,2021-01,post_close,comment,wallstreetbets,t1_gl1gt9l,Where do we go from here and who is going to step up to help us?,his name is GME,no_expectation,no
 205,test,2020-11,pre_open,comment,wallstreetbets,t1_ge4rwwy,"What Are Your Moves Tomorrow, November 30, 2020",anyone buying up black Friday deals? i might buy something from GameStop later. they got a [15% Cashback](https://www.rakuten.com/r/DELIAG124?eeid=28187) going on.+ I'm holding GME calls lol,no_expectation,no
 206,test,2020-12,post_close,submission,wallstreetbets,t3_kign9p,,End of the World for GME Bears | 2012 🎮 🎮🚀🚀,bullish,no
-207,dev,2021-03,post_close,comment,gme,t1_gritz3v,Daily Discussion Chat - Start Here,"Wasn’t calling it a conspiracy. More like being overly pessimistic, I am ride or die with GME. Just the in fighting is getting to me.",bullish,no
-208,dev,2020-11,post_close,comment,wallstreetbets,t1_gcwi0xq,"Daily Discussion Thread for November 17, 2020",Man another rough day for GME holders today,mixed_uncertain,no
+207,dev,2021-03,post_close,comment,gme,t1_gritz3v,Daily Discussion Chat - Start Here,"Wasn’t calling it a conspiracy. More like being overly pessimistic, I am ride or die with GME. Just the in fighting is getting to me.",no_expectation,no
+208,dev,2020-11,post_close,comment,wallstreetbets,t1_gcwi0xq,"Daily Discussion Thread for November 17, 2020",Man another rough day for GME holders today,no_expectation,no
 209,dev,2020-11,post_close,comment,wallstreetbets,t1_gbebutt,How hard is it to double your money once a day 10 times in a row?,"I was thinking about this too and I was trying to figure out which method is best because if you risk less you stay in the account longer but at the same time you run more rolls of the dice and the more rolls you take the lower your odds of success due to reversion to the mean in theory. Not that I understand it all well enough to put it into a sound paper or anything but basically I thought you would do better trying to make large bets than you would small bets. I think there was a GME guy here who bet 100k into options of some sort that I read about lurking and he is part of the reason why I got to thinking about it. In one trade he became a millionaire and the risk level for that trade was much lower than anything I'd have ever seen because the stock was at the bottom and the odds of failure were pretty low insofar as it going against him though odds of it going in his favor was high. While I don't understand video game consoles well I guess he would have won that bet no matter what so it was a good bet.
 
 In a sense thats where I am coming from I think where larger bets with more researched and certain outcomes would do better than smaller bets even if the same research is applied simply based on the number of bets total. I guess it just seems counterintuitive to do.
@@ -682,21 +682,21 @@ In a sense thats where I am coming from I think where larger bets with more rese
 
 &amp;#x200B;
 
-That is the video I think I got it from at about an hour in. It's from a professor at the University of California Irvine who discusses flipping a coin risking very little versus flipping a coin risking everything and offers the mathematical proof that you are better off risking everything upfront than you are risking very little over time.",mixed_uncertain,no
+That is the video I think I got it from at about an hour in. It's from a professor at the University of California Irvine who discusses flipping a coin risking very little versus flipping a coin risking everything and offers the mathematical proof that you are better off risking everything upfront than you are risking very little over time.",no_expectation,no
 210,dev,2021-04,post_close,comment,wallstreetbets,t1_guryrl4,"GME Megathread for April 16, 2021","Shit decision from all around bad mods. Unsurprising really. If things are getting buried under gme threads it’s because more of your subs care about gme than those things you mentioned, but you have chosen to morph the sub into what you want it to be. Practically by carrying out a type of censoring of the sub of gme content. Extremely sus, but not surprising.",no_expectation,no
 211,test,2021-04,post_close,submission,gme,t3_n1lmdn,,"What will happen if GME decide to issue dividends with all the synthetic shares?
 
 Like who will should get the dividend? Could that be the next step after the voting requested by the company ?
 Does that means shares recall ?",no_expectation,no
 212,dev,2021-02,pre_open,comment,gme,t1_gob77de,$GME - The Bringer of Doom and a Market Crash,"They will definitely manufacture a ""crash"" just so they can shake you of all those delicious GME shares you guys have nom nom nom 😋",bullish,no
-213,dev,2021-02,pre_open,comment,wallstreetbets,t1_glkk4mx,"Happy Cake Day, Wallstreetbets.","Don’t invest, just don’t. You have to educate yourself on investing first. If you need help for investing, you’ll need help for selling at some point and you might not receive help, anyways GME is 300+ now, $200 isn’t enough for it.",bullish,no
+213,dev,2021-02,pre_open,comment,wallstreetbets,t1_glkk4mx,"Happy Cake Day, Wallstreetbets.","Don’t invest, just don’t. You have to educate yourself on investing first. If you need help for investing, you’ll need help for selling at some point and you might not receive help, anyways GME is 300+ now, $200 isn’t enough for it.",no_expectation,no
 214,dev,2020-12,post_close,comment,wallstreetbets,t1_gen5m4u,"Weekend Discussion Thread for the Weekend of December 04, 2020",Why is everyone so obsessed with game stop stock?,no_expectation,no
-215,dev,2020-11,pre_open,comment,wallstreetbets,t1_gdr41df,"What Are Your Moves Tomorrow, November 27, 2020","Gonna sell my nio for more gme, also aapl bout to make run to 135",bullish,no
+215,dev,2020-11,pre_open,comment,wallstreetbets,t1_gdr41df,"What Are Your Moves Tomorrow, November 27, 2020","Gonna sell my nio for more gme, also aapl bout to make run to 135",no_expectation,no
 216,dev,2020-12,post_close,comment,wallstreetbets,t1_gebuc5x,The REAL Greatest Short Burn of the Century Part III: GME Infinity War,"Note this is for Q4. Current Q4 guess is $1.7.
 
 Basically solidifies GME is not near term bankrupt. How they choose to use the console money is another story.",no_expectation,no
 217,dev,2020-12,post_close,comment,wallstreetbets,t1_gf7vcn0,Lord Cohen is not done with GME management yet,Exactly who needs GameStop when can’t differentiate themselves from all other retailers and yes we’re WSB lol,no_expectation,no
-218,dev,2021-01,pre_open,comment,wallstreetbets,t1_gkx0xju,"What Are Your Moves Tomorrow, January 27, 2021",Fuck em'. I'm holding my remaining GME until 0.,bullish,no
+218,dev,2021-01,pre_open,comment,wallstreetbets,t1_gkx0xju,"What Are Your Moves Tomorrow, January 27, 2021",Fuck em'. I'm holding my remaining GME until 0.,no_expectation,no
 219,dev,2021-02,pre_open,comment,wallstreetbets,t1_gnz49m2,He said it!,So what you're saying is guns have the same letters as gnus so buy more gamestop?,no_expectation,no
 220,dev,2021-02,pre_open,comment,stocks,t1_gn18br0,How do people find stocks before they explode?,"Steam/Valve has a 15 year head start, and they have almost all of the market share. At this point, people are just hoping GME will finally pivot to an online store model the same way people are hoping GM can successfully pivot to electric vehicles. I'm not saying they can't, just saying that the squeeze was driven more by the internet and less by fundamentals.",no_expectation,no
 221,dev,2021-02,pre_open,comment,wallstreetbets,t1_gotbcqy,“The real moon play”: Multi-faceted infinite squeeze cycle,You’re incorrect on that. Cohen and other institutions own most of the shares. Even if some people paperhand the majority of institutions will hold and gme will easily hit $1000 plus,bullish,no
@@ -712,12 +712,12 @@ It’s time we go back to normal, the pathetic posts stop and I want to see some
 Can somebody just YOLO $20k on some SPY FD’s or someone blow up their account on TSLA and we can all get back to normal?
 
 It’s got pathetic lately and I’m tired of the shit that’s being posted about how rinsed out everyone is.",no_expectation,no
-224,dev,2020-11,pre_open,comment,wallstreetbets,t1_ge5dht5,"Daily Discussion Thread for November 30, 2020",Gme or PLTR...,mixed_uncertain,no
+224,dev,2020-11,pre_open,comment,wallstreetbets,t1_ge5dht5,"Daily Discussion Thread for November 30, 2020",Gme or PLTR...,no_expectation,no
 225,dev,2020-12,pre_open,comment,wallstreetbets,t1_ged9ztx,"Daily Discussion Thread for December 02, 2020","No more retarded than every other momentum/meme run up this post talks about daily i.e. SPY, TSLA, NIO, CRSR, WEED, GME, AAPL, etc.
 
-Again, those same people who made huge gains on NIO through options were laughed at and told by Bears there is no hope.",bullish,no
-226,dev,2021-03,post_close,submission,gme,t3_mfyrj0,,GME charted vs ViacomCBS and Discovery,mixed_uncertain,no
-227,dev,2021-03,post_close,comment,wallstreetbets,t1_gpl7zxy,"What Are Your Moves Tomorrow, March 04, 2021","Got the day off, so will get an XL coffee and spend the day watching GME print.",no_expectation,no
+Again, those same people who made huge gains on NIO through options were laughed at and told by Bears there is no hope.",no_expectation,no
+226,dev,2021-03,post_close,submission,gme,t3_mfyrj0,,GME charted vs ViacomCBS and Discovery,unratable,no
+227,dev,2021-03,post_close,comment,wallstreetbets,t1_gpl7zxy,"What Are Your Moves Tomorrow, March 04, 2021","Got the day off, so will get an XL coffee and spend the day watching GME print.",bullish,no
 228,dev,2021-03,pre_open,comment,gme,t1_gpeywob,Daily Discussion Chat,"https://www.reddit.com/r/GME/comments/lu19yi/gme_stonk_call_option_data
 
 To comment on the stonk o meter",unratable,no
@@ -730,15 +730,15 @@ While all you autists have been drowning in NIOs tendies, my retarded self inclu
 233,dev,2021-02,post_close,comment,gme,t1_gn47j2i,GME 🦍 Roll Call! Are you Hodlin’? RAISE YOUR HAND! Is this shit global? Damn straight it is! RAISE YOUR HAND! Do you want to break the HFer’s down to nothing?! RAISE. YOUR. DIAMOND. MOTHER-FUCKING. HANDS!! 💎🙌🦍🚀🌔 Apes strong together. Not financial advice. Words to live by.,"question: how are we so sure that the law makers wony side with us on this one and prevent it from going to the moon?? This bothers me the most because the government is not on our side and will leave us dry and it has happened before.
 
 GME 210 @115",mixed_uncertain,no
-234,dev,2021-02,pre_open,submission,wallstreetbets,t3_lfaflz,,"First stop GME, Next stop ADGO!!! #whoneedsrobinhood",bullish,no
+234,dev,2021-02,pre_open,submission,wallstreetbets,t3_lfaflz,,"First stop GME, Next stop ADGO!!! #whoneedsrobinhood",no_expectation,no
 235,dev,2021-03,pre_open,comment,gme,t1_gq7f8jy,"It's happening, Papa Cohen to become CEO soon",https://financialpost.com/pmn/business-pmn/gamestop-taps-shareholder-ryan-cohen-to-lead-e-commerce-shift-bloomberg-3,unratable,no
 236,dev,2021-01,pre_open,comment,wallstreetbets,t1_gjtn3i1,GME Thread: The Wreckoning,"Dear glorious stock market gods
 
 I have bought £1k of GME at $39. I really want it to go 🚀 today. Please for me 🙏🏻",bullish,no
 237,dev,2021-04,pre_open,comment,gme,t1_gtoil6b,ONCE AGAIN NO IN-THE-MONEY CALLS WERE PURCHASED TODAY,"I would think that anyone trying to pump and dump a stock would get out after it was pumped. which happened a while ago.
 GME is more than that.",bullish,no
-238,dev,2021-02,pre_open,comment,stockmarket,t1_glq1ryf,"📈 This is genuine question as I'm very confused, are people pumping $ NOK 🚀 and sending it to the moon 🌙? If yes press ⬆️ otherwise let me know the alternative stonks please. [Just want to get an idea of where to pump with my limited budget]","NOK and AMC are so cheap invest a little in both? Neither have GME potential but definitely potential for growth. The movies will come back once more people are vaccinated. Maybe AMC pops like they say it will, or maybe it doesn’t and I just ride it out until the movies open back up. 🤷🏼‍♀️ This isn’t financial advice. I just like the stocks. I only 10 shares in each. 🤣",mixed_uncertain,no
+238,dev,2021-02,pre_open,comment,stockmarket,t1_glq1ryf,"📈 This is genuine question as I'm very confused, are people pumping $ NOK 🚀 and sending it to the moon 🌙? If yes press ⬆️ otherwise let me know the alternative stonks please. [Just want to get an idea of where to pump with my limited budget]","NOK and AMC are so cheap invest a little in both? Neither have GME potential but definitely potential for growth. The movies will come back once more people are vaccinated. Maybe AMC pops like they say it will, or maybe it doesn’t and I just ride it out until the movies open back up. 🤷🏼‍♀️ This isn’t financial advice. I just like the stocks. I only 10 shares in each. 🤣",no_expectation,no
 239,dev,2021-01,post_close,comment,wallstreetbets,t1_gjvg6oa,GME Thread: The Wreckoning,"Wsb has 1600 stimmy checks coming in.
 
-You can turn that 1600 to 10K just by holding shares in GME when the infinite squeeze happens.",no_expectation,no
-240,dev,2021-03,pre_open,comment,gme,t1_grg9iub,GME post squeeze met up,I could totally see it. A GME concert. Instead of Woodstock we have GameStonk,bullish,no
+You can turn that 1600 to 10K just by holding shares in GME when the infinite squeeze happens.",bullish,no
+240,dev,2021-03,pre_open,comment,gme,t1_grg9iub,GME post squeeze met up,I could totally see it. A GME concert. Instead of Woodstock we have GameStonk,no_expectation,no

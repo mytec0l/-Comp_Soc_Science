@@ -95,10 +95,10 @@ def validate_items(raw: str, expected_ids: list[str]) -> dict:
 
 
 def checkpoint_metadata(df: pd.DataFrame, args: argparse.Namespace) -> dict:
-    return {
+    metadata = {
         "version": 1,
         "model": args.model,
-        "system_prompt_sha256": hashlib.sha256(SYSTEM_PROMPT.encode()).hexdigest(),
+        "system_prompt_sha256": hashlib.sha256(getattr(args, "system_prompt", SYSTEM_PROMPT).encode()).hexdigest(),
         "schema": BatchClassification.model_json_schema(),
         "temperature": 0.0,
         "max_chars": args.max_chars,
@@ -106,6 +106,31 @@ def checkpoint_metadata(df: pd.DataFrame, args: argparse.Namespace) -> dict:
         "input_sha256": hashlib.sha256(format_batch_prompt(df, 0).encode()).hexdigest(),
         "input_rows": len(df),
     }
+    if getattr(args, "backend", "developer") == "vertex":
+        metadata.update(backend="vertex", project=args.project, location=args.location, temperature=None)
+    if getattr(args, "thinking_level", None):
+        metadata["thinking_level"] = args.thinking_level.upper()
+    return metadata
+
+
+def create_client(args):
+    from google import genai
+    from google.genai import types
+    options = types.HttpOptions(retry_options=types.HttpRetryOptions(attempts=1))
+    if args.backend == "vertex":
+        import google.auth
+        credentials, _ = google.auth.default(
+            scopes=["https://www.googleapis.com/auth/cloud-platform"],
+            quota_project_id=args.project,
+        )
+        print(f"Backend: Google Cloud / Vertex | project={args.project} | location={args.location}", flush=True)
+        return genai.Client(vertexai=True, project=args.project, location=args.location,
+                            credentials=credentials, http_options=options)
+    api_key = os.environ.get(args.api_key_env, "").strip()
+    if not api_key:
+        raise EnvironmentError(f"Missing {args.api_key_env} environment variable")
+    print("Backend: Gemini Developer API / AI Studio", flush=True)
+    return genai.Client(vertexai=False, api_key=api_key, http_options=options)
 
 
 def guard_checkpoint(ckpt_path: Path, metadata: dict, output_path: Path) -> None:
@@ -119,12 +144,31 @@ def guard_checkpoint(ckpt_path: Path, metadata: dict, output_path: Path) -> None
         meta_path.write_text(json.dumps(metadata, indent=2, ensure_ascii=False), encoding="utf-8")
 
 
+class RequestPacer:
+    """Space all request starts, including retries and consecutive batches."""
+
+    def __init__(self, rpm: float):
+        self.interval = 60.0 / rpm if rpm > 0 else 0.0
+        self.last_start = None
+
+    def wait(self) -> None:
+        if self.last_start is not None:
+            delay = self.interval - (time.monotonic() - self.last_start)
+            if delay > 0:
+                time.sleep(delay)
+        self.last_start = time.monotonic()
+
+
 def classify_batch(
     client: genai.Client,
     model: str,
     batch_df: pd.DataFrame,
     max_chars: int,
     max_retries: int,
+    system_prompt: str = SYSTEM_PROMPT,
+    pacer: RequestPacer | None = None,
+    temperature: float | None = 0.0,
+    thinking_level: str | None = None,
 ) -> list[dict]:
     from google.genai import errors as genai_errors, types
 
@@ -132,19 +176,29 @@ def classify_batch(
     expected_ids = list(batch_df["record_id"])
 
     config = types.GenerateContentConfig(
-        system_instruction=SYSTEM_PROMPT,
-        temperature=0.0,
+        system_instruction=system_prompt,
+        temperature=temperature,
         response_mime_type="application/json",
         response_schema=BatchClassification,
+        thinking_config=types.ThinkingConfig(thinking_level=thinking_level.upper()) if thinking_level else None,
     )
 
     for attempt in range(1, max_retries + 1):
+        if pacer is not None:
+            pacer.wait()
         try:
             resp = client.models.generate_content(
                 model=model,
                 contents=prompt,
                 config=config,
             )
+            usage = getattr(resp, "usage_metadata", None)
+            if usage is not None:
+                counts = {name: getattr(usage, name, None) for name in (
+                    "prompt_token_count", "cached_content_token_count",
+                    "candidates_token_count", "thoughts_token_count", "total_token_count",
+                )}
+                print("  Usage (this attempt): " + json.dumps(counts), flush=True)
             by_id = validate_items(resp.text, expected_ids)
             return [
                 {
@@ -159,12 +213,16 @@ def classify_batch(
         except genai_errors.APIError as exc:
             msg = str(exc)
             status = getattr(exc, "code", None)
-            if status in (401, 403, 404):
+            if status is not None and 400 <= status < 500 and status not in (408, 429):
                 raise
-            wait = min(60, 2 ** attempt)
+            if attempt == max_retries:
+                raise RuntimeError(f"Batch failed after {max_retries} attempts (HTTP {status}); completed batches remain saved") from exc
+            wait = min(60, (30 if status == 503 else 2) * 2 ** (attempt - 1))
             print(f"  APIError ({status}) attempt {attempt}/{max_retries}: {msg[:180]}. Sleeping {wait}s...", flush=True)
             time.sleep(wait)
         except Exception as exc:
+            if attempt == max_retries:
+                raise RuntimeError(f"Batch failed after {max_retries} attempts; completed batches remain saved") from exc
             wait = min(30, 2 ** attempt)
             print(f"  Parse/validation retry {attempt}/{max_retries}: {exc}. Sleeping {wait}s...", flush=True)
             time.sleep(wait)
@@ -182,6 +240,11 @@ def export_csv(input_df: pd.DataFrame, done: dict[str, dict], output_path: Path)
 
 
 def run(args: argparse.Namespace) -> None:
+    if args.backend == "vertex" and not args.project:
+        raise ValueError("--backend vertex requires an explicit --project Google Cloud project ID")
+    args.system_prompt = args.prompt_file.read_text(encoding="utf-8") if args.prompt_file else SYSTEM_PROMPT
+    if not args.system_prompt.strip():
+        raise ValueError("System prompt must not be empty")
     if args.batch_size <= 0 or args.max_chars < 0 or args.rpm < 0 or args.max_retries < 1:
         raise ValueError("Invalid batch size, text limit, RPM, or retry count")
     if args.max_batches is not None and args.max_batches < 1:
@@ -204,15 +267,7 @@ def run(args: argparse.Namespace) -> None:
             print("Dry run passed. No API request or output write performed.")
             return
 
-    api_key = os.environ.get(args.api_key_env, "").strip()
-    if not api_key:
-        raise EnvironmentError(
-            f"Missing {args.api_key_env} environment variable. "
-            f"In PowerShell: $env:{args.api_key_env}='your_key_here'"
-        )
-
-    from google import genai
-    client = genai.Client(api_key=api_key)
+    client = create_client(args)
     if args.list_models:
         list_flash_models(client)
         return
@@ -231,22 +286,16 @@ def run(args: argparse.Namespace) -> None:
         print(f"All records already classified -> {args.output}", flush=True)
         return
 
-    min_interval = 60.0 / args.rpm if args.rpm > 0 else 0.0
+    pacer = RequestPacer(args.rpm)
     total_batches = (len(todo) + args.batch_size - 1) // args.batch_size
     if args.max_batches is not None:
         total_batches = min(total_batches, args.max_batches)
 
-    last_call = 0.0
     try:
         with ckpt_path.open("a", encoding="utf-8") as ckpt_writer:
             for b_idx in range(total_batches):
                 start = b_idx * args.batch_size
                 batch = todo.iloc[start:start + args.batch_size]
-
-                elapsed = time.monotonic() - last_call
-                if min_interval > elapsed:
-                    time.sleep(min_interval - elapsed)
-                last_call = time.monotonic()
 
                 results = classify_batch(
                     client=client,
@@ -254,6 +303,10 @@ def run(args: argparse.Namespace) -> None:
                     batch_df=batch,
                     max_chars=args.max_chars,
                     max_retries=args.max_retries,
+                    system_prompt=args.system_prompt,
+                    pacer=pacer,
+                    temperature=None if args.backend == "vertex" else 0.0,
+                    thinking_level=args.thinking_level,
                 )
                 for row in results:
                     ckpt_writer.write(json.dumps(row, ensure_ascii=False) + "\n")
@@ -271,10 +324,18 @@ def main() -> None:
     parser.add_argument("--input", type=Path, default=ROOT / "data/intermediate/window_sample_18k.csv")
     parser.add_argument("--output", type=Path, default=ROOT / "data/intermediate/gemini_predictions_18k.csv")
     parser.add_argument("--model", default="gemini-3.5-flash-lite")
+    parser.add_argument("--backend", choices=["developer", "vertex"], default="developer",
+                        help="developer: AI Studio API key; vertex: Google Cloud using ADC")
+    parser.add_argument("--project", default=None, help="Google Cloud project ID required for vertex")
+    parser.add_argument("--location", default="global", help="Vertex model location")
+    parser.add_argument("--thinking-level", choices=["low", "medium", "high"], default=None,
+                        help="Optional Gemini thinking level; changes require a new output checkpoint")
+    parser.add_argument("--prompt-file", type=Path, default=None,
+                        help="Optional versioned system prompt; omit to retain the original v1 prompt")
     parser.add_argument("--batch-size", type=int, default=35)
     parser.add_argument("--rpm", type=float, default=12.0, help="Max requests per minute (0 disables sleep)")
     parser.add_argument("--max-chars", type=int, default=0, help="Optional text limit; 0 (default) preserves full text")
-    parser.add_argument("--max-retries", type=int, default=5)
+    parser.add_argument("--max-retries", type=int, default=5, help="Maximum attempts per batch, including the initial request")
     parser.add_argument("--max-batches", type=int, default=None, help="Optional cap for smoke testing")
     parser.add_argument("--split", default=None, help="Optional split filter (e.g. dev or test)")
     parser.add_argument("--api-key-env", default="GEMINI_API_KEY")
