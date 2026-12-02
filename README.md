@@ -1,154 +1,122 @@
-# GameStop Reddit Dataset — Pipeline
+# Reddit Expectations and GameStop (GME)
 
-The scripts turn raw Reddit dumps into cleaned GameStop-related activity datasets and join daily activity with GME prices.
+Computational Social Science · National University of Kyiv-Mohyla Academy  
+Team 11 — Nikita Dyshlyuk, Dmytrii Saliuk
 
-## Setup and paths
+## Project overview
 
-Install Python, pandas and yfinance (`python -m pip install pandas yfinance`), then place the original
-`RC_*.csv` and `RS_*.csv` files in `data/RedditFiltered/` inside this repository.
-CSV data is excluded from Git and must be supplied separately.
+This project investigates Reddit discussion of GameStop between November 2020 and April 2021. It examines changes in online attention, participation across communities and expressed price expectations, and whether morning expectations provide additional information about subsequent GME returns.
 
-Run the pipeline from the repository root:
+The project covers data collection and preparation (Homework 2), exploratory analysis (Homework 3) and the final behavioural research (Homework 4).
 
-```sh
+## Data
+
+- [Final research data and supporting files (Google Drive)](https://drive.google.com/drive/folders/1EaQChGqJW0jlMo84Ubhk6UYkENpJFRK8?usp=sharing)
+- [Original Homework 2 dataset](https://drive.google.com/file/d/12uJ6CQ1TaRlWhLNIU0tF4MryfmxVm7lY/view?usp=sharing)
+- Sources: [Pushshift Reddit archives](https://academictorrents.com/details/ba051999301b109eab37d16f027b3f49ade2de13) and [Yahoo Finance — GME](https://finance.yahoo.com/quote/GME/history/).
+
+| Dataset characteristic | Value |
+| --- | --- |
+| Collection period (UTC) | 1 Nov 2020 – 30 Apr 2021 |
+| Reddit records | 1,908,350 |
+| Comments | 1,639,969 |
+| Submissions | 268,381 |
+| Final Reddit CSV | 30 columns, approximately 1.150 GB |
+| Complete New York calendar dates | 180 |
+| Labelled expectation sample | 9,703 texts across 123 trading sessions |
+| Manual annotation sample | 240 texts (120 dev / 120 test) |
+
+**Subreddits:** r/wallstreetbets, r/stocks, r/investing, r/StockMarket, r/options and r/GME.
+
+`reddit_final.csv` contains individual Reddit records with identifiers, author and account information, timestamps, text and text status, thread context, engagement fields, lexical indicators and source information. `daily_final.csv` contains activity and author counts aggregated by New York date, joined with adjusted GME market data. The two incomplete boundary dates are flagged; market values remain missing on non-trading days.
+
+## Repository structure
+
+| Path | Purpose |
+| --- | --- |
+| [`notebooks/Final_analysis.ipynb`](notebooks/Final_analysis.ipynb) | Final research: validation, statistics, figures and robustness checks |
+| [`notebooks/Data_analysis.ipynb`](notebooks/Data_analysis.ipynb) | Earlier exploratory analysis |
+| [`scripts/reddit_pipeline/`](scripts/reddit_pipeline/) | Topic filtering, merging and cleaning |
+| [`scripts/market_data/`](scripts/market_data/) | Market data processing and NYSE session calendar |
+| [`scripts/final_dataset/`](scripts/final_dataset/) | Construction and validation of the final datasets |
+| [`scripts/labelling/`](scripts/labelling/) | Text classification, evaluation and prompts |
+| [`annotations/`](annotations/) | Reviewed manual annotations and final model predictions |
+| [`intermediate_reports/`](intermediate_reports/) | Reports from earlier project stages |
+
+## Reproduce the final analysis
+
+### 1. Clone the repository and install dependencies
+
+Use Python 3.11 or later. From a terminal:
+
+```bash
+git clone https://github.com/mytec0l/-Comp_Soc_Science.git
+cd ./-Comp_Soc_Science
+python -m pip install jupyter pandas==3.0.1 numpy==2.3.5 matplotlib scipy statsmodels pydantic tzdata
+```
+
+### 2. Download the research files
+
+Download the required inputs from the [Google Drive data folder](https://drive.google.com/drive/folders/1EaQChGqJW0jlMo84Ubhk6UYkENpJFRK8?usp=sharing). The `data/` directory is excluded from Git. Place the files in the repository root using the following layout:
+
+```text
+data/
+├── final/
+│   ├── reddit_final.csv
+│   └── daily_final.csv
+├── intermediate/
+│   ├── gme_prices.csv
+│   ├── window_sample_cap40.csv
+│   ├── window_sample_cap40.manifest.json
+│   ├── gemini_window_cap40_vertex38_low_v2.csv.checkpoint.jsonl
+│   └── gemini_window_cap40_vertex38_low_v2.csv.checkpoint.jsonl.meta.json
+└── labelling_experiments/
+    ├── gemini_dev_vertex38_low_v2.csv
+    └── gemini_test_vertex38_low_v2.csv
+```
+
+The annotation CSVs and the fixed prompt are referenced from the repository itself. Keep the downloaded files unchanged: the notebook checks hashes, record IDs, text and model metadata against the saved artefacts.
+
+### 3. Run the notebook
+
+```bash
+jupyter notebook notebooks/Final_analysis.ipynb
+```
+
+Select **Restart Kernel and Run All Cells**. The notebook uses saved model predictions, so reproducing its figures and statistics does not require a Gemini API key or new inference. The results and figures are displayed in the notebook.
+
+## Data preparation pipeline
+
+The following steps are for rebuilding the datasets, not for running the final analysis from the supplied research files.
+
+The original monthly comment (`RC_*.csv`) and submission (`RS_*.csv`) files, already restricted to the selected subreddits, belong in `data/RedditFiltered/`. They can be obtained from the archive using the [Reddit dump extractor](https://github.com/SanGreel/reddit-dump-extractor).
+
+```bash
+python -m pip install yfinance
 python scripts/reddit_pipeline/filter.py
 python scripts/reddit_pipeline/merge.py
 python scripts/reddit_pipeline/check.py
 python scripts/market_data/download_prices.py
-python scripts/market_data/merges_prices.py
-```
-
-Optionally, run `python scripts/reddit_pipeline/combine.py` after filtering to produce daily
-activity statistics in `data/intermediate/reddit_daily.csv`.
-
-`download_prices.py` requires internet access. Run `notebooks/Data_analysis.ipynb`
-with the working directory set to the repository root or `notebooks/`; it reads
-the intermediate datasets. Its additional dependencies are Jupyter, NumPy,
-Matplotlib and seaborn (`python -m pip install jupyter numpy matplotlib seaborn`).
-
-All data paths are resolved relative to the script's location, independently of
-the current working directory or computer username. When running from another
-directory, specify the path to the script. The data layout is:
-
-```text
-data/
-  RedditFiltered/        # Original monthly CSV files (provide these)
-  GameStopSubset/         # Filtered CSV files and summary.csv (generated)
-  intermediate/
-    gamestop_dataset.csv  # Merged Reddit dataset
-    gamestop_clean.csv    # Cleaned Reddit dataset
-    reddit_daily.csv      # Daily Reddit statistics (UTC)
-    gme_prices.csv        # Downloaded GME prices
-    daily_reddit_gme.csv  # Daily Reddit activity joined with prices
-  final/
-    reddit_final.csv     # One row per Reddit record; 35 selected fields
-    daily_final.csv      # One row per New York calendar day, with existing prices
-```
-
-All five CSV files in `intermediate/` are intermediate datasets. Output
-directories are created as needed; `data/` is excluded from Git.
-
-## Final research datasets
-
-**Google Drive (final datasets):** https://drive.google.com/drive/folders/1EaQChGqJW0jlMo84Ubhk6UYkENpJFRK8?usp=sharing
-
-```sh
-python -m pip install pandas==3.0.1 numpy==2.3.5 tzdata
 python scripts/final_dataset/build_final.py
 ```
 
-Requires Python 3.11+. Add `--overwrite` to rebuild existing outputs.
-Close the output CSVs in other applications before rebuilding.
-Using only the existing `gamestop_clean.csv` and `gme_prices.csv`, the script
-creates two UTF-8 CSV files in `data/final/`:
+The pipeline selects GME-related text, combines monthly files, removes duplicate IDs and empty fields, and prepares the record-level and daily datasets. The final builder uses the cleaned corpus and market CSV, adds New York time and trading-session information, and uses available parent-post titles. Original monthly submission CSVs may supplement missing parent titles.
 
-- **`reddit_final.csv`**: one post/comment per row; 35 selected fields. Typed
-  IDs distinguish posts from comments. Exact duplicates are removed; conflicting
-  IDs stop the build. Unknown authors and deleted/removed body placeholders
-  become empty cells; `text_status` preserves the reason. Text keeps case,
-  punctuation, emoji and paragraphs. Combine `title` and `text` for post content.
-  `thread_id` links to a post's `record_id`; some parent posts are absent.
-  Added context includes absolute `permalink` URLs, account IDs and flairs,
-  moderator/submitter roles, locked/stickied flags, awards, upvote ratios,
-  crosspost counts, community-size snapshots, source links and removal reasons.
-  `parent_post_title` is the actual root post's title for matched comments only;
-  unmatched comments stay empty. It repeats context, not additional observations.
-  `is_edited`, `edited_utc` and `retrieved_utc` describe edits and collection time;
-  source `retrieved_on`/`retrieved_utc` are unified. Engagement and subscriber
-  counts are collection snapshots, not necessarily values at publication time.
-- **`daily_final.csv`**: counts, unique known authors, records per known author,
-  existing adjusted price/volume, and trading-day returns by New York date.
-  Non-market values stay empty; bots are not filtered. `is_trading_day` reflects
-  the existing price file, and `is_partial_day` flags source boundary days.
+For exact reproduction of the reported analysis, use the saved datasets and market prices rather than downloading new prices or rebuilding the corpus. The builder refuses to replace existing final files unless `--overwrite` is supplied. Earlier exploratory processing also includes `combine.py` and `merges_prices.py`.
 
-UTC timestamps use `YYYY-MM-DDTHH:MM:SSZ`; `date_ny` uses `YYYY-MM-DD`.
-Account creation dates remain nullable, without imputation. Missing CSV values
-are empty cells; use `keep_default_na=False` when reading text with pandas.
-The default UTC coverage is `[2020-11-01, 2021-05-01)`. The script reads/writes
-in chunks, reopens CSVs to verify counts, and prints checks to the console.
-The main CSV must reach **1 GiB (1,073,741,824 bytes)** before it replaces an
-existing output. Small test inputs can use `--min-bytes 0`. Added fields and
-parent titles come from the same existing corpus; no new records are downloaded.
-Current build: **1,908,350 records, 35 fields, 1,103,982,835 bytes
-(1.104 GB / 1.028 GiB)**, covering November 2020 through April 2021.
-Original inputs stay unchanged. No separate documentation or report files are
-created. See `python scripts/build_final.py --help` for optional paths and dates.
+## Research methodology
 
-## Pipeline
+The expectation analysis uses a deterministic sample of up to 40 texts per trading day and time window (00:00–09:29 and 16:00–23:59, New York time). Saved Gemini 3.8 Flash classifications (LOW thinking level, prompt v2) distinguish bullish, bearish, mixed/uncertain, no expectation and unratable texts. The primary measure is the daily bullish share; this measures expressed price expectations rather than general sentiment.
 
-**1. `filter.py` — Extract GME-related rows**
-Scans raw Reddit comment (`RC_*.csv`) and submission (`RS_*.csv`) files month by month, in 200k-row chunks to keep memory usage low. A regex (`\bGME\b|Game\s*Stop`, case-insensitive) is matched against `body` (comments) or `title` + `selftext` (submissions). Matching rows are written to `GameStopSubset/`, one output file per input file, plus a `summary.csv` with row counts and output size per file.
+The final analysis combines community transitions, author concentration (Gini and Lorenz curves), vocabulary comparisons, event and weekly activity patterns, Spearman correlations, moving-block bootstrap intervals, and regression with HAC uncertainty. Forecasts are evaluated chronologically, using data through February for training and March–April for testing.
 
-**2. `merge.py` — Merge filtered files into one dataset**
-Merges every `RC_*.csv`/`RS_*.csv` file in `GameStopSubset/` into a single `gamestop_dataset.csv`. First does a header-only pass over all files to build a unified column set (since comment and submission files don't share the exact same schema), then re-reads each file in 100k-row chunks, adds three derived columns — `record_type` (`comment`/`submission`, from the `RC_`/`RS_` prefix), `source_file` (for provenance), and `date` (parsed from `created_utc`) — and reindexes each chunk to the unified column order before appending to the output. This is the exact step that produces the input `check.py` consumes.
+## Main findings
 
-**3. `check.py` — Clean the merged dataset**
-Takes `gamestop_dataset.csv` (produced by `merge.py`) and:
-- drops fully empty columns
-- deduplicates by `id` (or full-row if no `id`)
-- normalizes `created_utc`/`date` into a single `date` column
-- builds a unified `clean_text` field from `title` + `selftext` + `body`, stripping `[deleted]`/`[removed]` placeholders
-- prints summary stats (row/column counts, duplicates dropped, breakdown by type/subreddit/month, missing values)
+- March recovered 76.3% of January's peak closing price, but only 24.8% of its peak daily Reddit activity.
+- r/GME's share increased from 0.84% in January to 44.57% in March; most observed prior-WSB entrants also continued participating in WSB during the follow-up period.
+- Morning bullishness was associated with the previous trading session's return (Spearman ρ = 0.263). Reliable additional forecast value was not established.
+- The most active 1% of identified authors accounted for approximately 17–20% of monthly records.
 
-Output: `gamestop_clean.csv`.
+## Limitations
 
-**4. `download_prices.py` — Download GME prices**
-Downloads daily adjusted OHLCV prices for November 2020 through April 2021 using
-yfinance and saves `data/intermediate/gme_prices.csv`.
-
-**5. `merges_prices.py` — Join daily Reddit activity with prices**
-Reads `gamestop_clean.csv`, groups comments and submissions by date in
-`America/New_York`, and joins them with `gme_prices.csv`. Saves calendar-day
-activity, prices, returns and a trading-day flag to
-`data/intermediate/daily_reddit_gme.csv`.
-
-**Optional: `combine.py` — Aggregate filtered Reddit files**
-Reads `data/GameStopSubset/` and saves counts, unique users and score statistics
-by UTC date to `data/intermediate/reddit_daily.csv`.
-
-## Dataset snapshot (from the last `check.py` run)
-
-- **Time range:** November 2020 – April 2021
-- **Row count by month:**
-
-| Month | Rows |
-|---|---|
-| 2020-11 | 14,951 |
-| 2020-12 | 42,622 |
-| 2021-01 | 683,155 |
-| 2021-02 | 540,608 |
-| 2021-03 | 497,579 |
-| 2021-04 | 129,435 |
-
-This traces the Reddit activity spike around the GameStop short squeeze (late Jan 2021 peak).
-
-- **Shape:** 111 columns after cleaning
-- **Row types:** `comment` (from `RC_*` files) and `submission`-derived rows (from `RS_*` files), tracked via `record_type`
-- **Key columns:** `record_type`, `source_file`, `date`, `datetime`, `clean_text`, plus ~87 columns with missing values (mostly Reddit metadata like `author_flair_*`, `gallery_data`, `poll_data`, `crosspost_parent_list` — these are mostly empty because most posts don't use those features, not a data quality issue)
-- **`clean_text` examples:** short stock-ticker mentions ("AMZN FDX TAN GME") up to full comment threads discussing GME positions and options plays — confirms the filter is correctly capturing GME-related discussion, not noise
-
-## Notes for the report
-
-- The filter is intentionally broad (any GME/GameStop mention), so `gamestop_clean.csv` is a discussion corpus, not a pre-labeled sentiment or event dataset — that would be a next step.
-- With `merge.py` included, every preprocessing step from raw dumps to `gamestop_clean.csv` is reproducible from this repo (`filter.py` → `merge.py` → `check.py`), given the original monthly Reddit dumps as input to `filter.py`.
-- `check.py` doesn't hardcode a schema — it checks for known column names and adapts, so it would tolerate minor differences in source files.
+The corpus is keyword-selected and does not represent all investors or complete Reddit threads. Accounts are not necessarily individual people. Manual labels were reviewed after model predictions were seen; the 83.3% test agreement is therefore post-hoc, not independent held-out accuracy (macro-F1: 0.484). Rare categories remain poorly measured. The analyses are exploratory and observational; associations do not establish causality or a reliable trading strategy.
