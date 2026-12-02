@@ -8,12 +8,15 @@ from pathlib import Path
 import re
 import shutil
 import tempfile
+import sys
 
 import numpy as np
 import pandas as pd
 
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
+from scripts.market_data.nyse_calendar import session_flags
 
 INPUT_COLUMNS = [
     "record_type", "id", "subreddit", "author", "created_utc", "title",
@@ -159,8 +162,7 @@ def prepare(chunk, changes, start, end, post_titles):
     ny_dt = out["created_utc"].dt.tz_convert("America/New_York")
     out["date_ny"] = ny_dt.dt.date
     out["ny_hour"] = ny_dt.dt.hour.astype("Int64")
-    ny_mins = ny_dt.dt.hour * 60 + ny_dt.dt.minute
-    out["is_nyse_open"] = ((ny_dt.dt.day_of_week < 5) & (ny_mins >= 9 * 60 + 30) & (ny_mins < 16 * 60)).astype("boolean")
+    out["is_nyse_open"] = session_flags(out["created_utc"])["is_nyse_open"]
 
     account_created = epoch(chunk["author_created_utc"])
     invalid_age = account_created.lt(pd.Timestamp("1970-01-01", tz="UTC")) | account_created.gt(out["created_utc"])
