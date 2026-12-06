@@ -35,27 +35,51 @@ The project covers data collection and preparation (Homework 2), exploratory ana
 | Path | Purpose |
 | --- | --- |
 | [`notebooks/Final_analysis.ipynb`](notebooks/Final_analysis.ipynb) | Final research: validation, statistics, figures and robustness checks |
-| [`notebooks/Data_analysis.ipynb`](notebooks/Data_analysis.ipynb) | Earlier exploratory analysis |
+| [`notebooks/Data_analysis_pt1.ipynb`](notebooks/Data_analysis_pt1.ipynb) | Initial exploratory analysis and research hypotheses |
+| [`notebooks/Data_analysis_pt2.ipynb`](notebooks/Data_analysis_pt2.ipynb) | Extended exploratory analysis, including market comparisons |
 | [`scripts/reddit_pipeline/`](scripts/reddit_pipeline/) | Topic filtering, merging and cleaning |
 | [`scripts/market_data/`](scripts/market_data/) | Market data processing and NYSE session calendar |
 | [`scripts/final_dataset/`](scripts/final_dataset/) | Construction and validation of the final datasets |
 | [`scripts/labelling/`](scripts/labelling/) | Text classification, evaluation and prompts |
 | [`annotations/`](annotations/) | Reviewed manual annotations and final model predictions |
 | [`intermediate_reports/`](intermediate_reports/) | Reports from earlier project stages |
+| [`Final_report.pdf`](Final_report.pdf) | Homework 4 research report: findings, figures, validation and limitations |
 
-## Reproduce the final analysis
+## Instructions to set up the project
 
-### 1. Clone the repository and install dependencies
+### Installation
 
-Use Python 3.11 or later. From a terminal:
+Use **Python 3.11 or later** and Git. Run the following commands in a terminal to download the complete repository, preserving its folder structure:
 
 ```bash
 git clone https://github.com/mytec0l/-Comp_Soc_Science.git
 cd ./-Comp_Soc_Science
-python -m pip install jupyter pandas==3.0.1 numpy==2.3.5 matplotlib scipy statsmodels pydantic tzdata
+python -m venv .venv
 ```
 
-### 2. Download the research files
+Activate the environment on Windows PowerShell:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+On macOS or Linux:
+
+```bash
+source .venv/bin/activate
+```
+
+Then install the dependencies for the final analysis, both EDA notebooks and the data preparation scripts:
+
+```bash
+python -m pip install jupyter pandas==3.0.1 numpy==2.3.5 matplotlib scipy statsmodels pydantic tzdata seaborn scikit-learn yfinance
+```
+
+The final analysis uses saved classifications and does not require a Gemini API key. Running new classifications through `scripts/labelling/classify_gemini.py` additionally requires `google-genai` and authentication; this is separate from reproducing the submitted results.
+
+Keep the terminal in the repository root when following the commands below. The final notebook and current pipeline use paths relative to the project. The initial EDA notebook has a legacy local path; see the notebook instructions below before running it.
+
+### Download the files for the final analysis
 
 Download the required inputs from the [Google Drive data folder](https://drive.google.com/drive/folders/1EaQChGqJW0jlMo84Ubhk6UYkENpJFRK8?usp=sharing). The `data/` directory is excluded from Git. Place the files in the repository root using the following layout:
 
@@ -77,32 +101,74 @@ data/
 
 The annotation CSVs and the fixed prompt are referenced from the repository itself. Keep the downloaded files unchanged: the notebook checks hashes, record IDs, text and model metadata against the saved artefacts.
 
-### 3. Run the notebook
+### How to open and use notebooks on your device
+
+1. Complete the installation and place the downloaded files in the folders shown above.
+2. Open a terminal in the repository root and activate the same `.venv` environment.
+3. Start the final notebook:
 
 ```bash
 jupyter notebook notebooks/Final_analysis.ipynb
 ```
 
-Select **Restart Kernel and Run All Cells**. The notebook uses saved model predictions, so reproducing its figures and statistics does not require a Gemini API key or new inference. The results and figures are displayed in the notebook.
+4. In the browser window opened by Jupyter, select the Python kernel for this environment, then restart the kernel and run all cells from top to bottom.
+5. Read the tables, figures and explanations directly in the notebook. Save the notebook to retain newly generated outputs.
 
-## Data preparation pipeline
+You can also open the project folder in VS Code with its Python and Jupyter extensions, open the `.ipynb` file, and select the project's `.venv` as the notebook kernel.
 
-The following steps are for rebuilding the datasets, not for running the final analysis from the supplied research files.
+`Final_analysis.ipynb` runs independently of the earlier notebooks once its inputs are in place. It uses saved model predictions, so reproducing its figures and statistics does not require new inference. Opening the notebook on GitHub lets you inspect its saved outputs without installing Python or downloading the data.
 
-The original monthly comment (`RC_*.csv`) and submission (`RS_*.csv`) files, already restricted to the selected subreddits, belong in `data/RedditFiltered/`. They can be obtained from the archive using the [Reddit dump extractor](https://github.com/SanGreel/reddit-dump-extractor).
+To follow the research chronologically, use this order:
+
+| Step | Material | Required inputs / setup |
+| --- | --- | --- |
+| 1 | `notebooks/Data_analysis_pt1.ipynb` | `data/intermediate/gamestop_clean.csv`; update the legacy `BASE` path as described below |
+| 2 | `notebooks/Data_analysis_pt2.ipynb` | `data/intermediate/gamestop_clean.csv` and `data/intermediate/daily_reddit_gme.csv` |
+| 3 | `notebooks/Final_analysis.ipynb` | Final research files listed above, plus the annotations and prompt included in the repository |
+| 4 | `Final_report.pdf` | Read the report summarizing the final analysis |
+
+For the first notebook, replace `BASE` in its setup cell with the **absolute path to your own `data/intermediate` folder**. Both `DATA_PATH` and `CACHE` are derived from `BASE`. For example, on Windows:
+
+```python
+BASE = r"C:\path\to\-Comp_Soc_Science\data\intermediate"
+```
+
+The two EDA notebooks share `eda_cache_v2.pkl`. If you change the underlying cleaned CSV, remove that generated cache before rerunning them so they read the updated data. Start Jupyter from the repository root or its `notebooks/` directory for the second EDA notebook and the final notebook.
+
+The final research files do not replace the earlier `gamestop_clean.csv` input. To rerun the EDA stages, restore the original Homework 2 cleaned dataset as `data/intermediate/gamestop_clean.csv`, or rebuild it using the pipeline below. Generate `daily_reddit_gme.csv` with `merges_prices.py` after the cleaned corpus and market prices are available.
+
+### Rebuild the datasets from the beginning
+
+Use this workflow to repeat data collection and preparation. For reproducing the final figures and statistics, use the supplied research files and the final notebook above.
+
+1. Download the raw **comments and submissions for November 2020 through April 2021** from the [Pushshift Reddit archives](https://academictorrents.com/details/ba051999301b109eab37d16f027b3f49ade2de13): six monthly comment archives (`RC_*.zst`) and six monthly submission archives (`RS_*.zst`).
+2. Use the external [Reddit dump extractor](https://github.com/SanGreel/reddit-dump-extractor), following its own installation instructions, to select `wallstreetbets`, `stocks`, `investing`, `StockMarket`, `options` and `GME`, and export CSV files. Set its input and output paths for your computer. This extraction tool is separate from this repository.
+3. Place the extracted, uncompressed monthly CSVs in `data/RedditFiltered/`, retaining their `RC_` and `RS_` prefixes. Include the comment `body` and submission `title`/`selftext` fields, alongside identifiers, timestamps, authors and available metadata. The repository's topic filter expects CSV input, not compressed raw archives.
+4. Run the following scripts **sequentially from the repository root**, waiting for each one to finish:
 
 ```bash
-python -m pip install yfinance
 python scripts/reddit_pipeline/filter.py
 python scripts/reddit_pipeline/merge.py
 python scripts/reddit_pipeline/check.py
 python scripts/market_data/download_prices.py
+python scripts/market_data/merges_prices.py
 python scripts/final_dataset/build_final.py
 ```
 
-The pipeline selects GME-related text, combines monthly files, removes duplicate IDs and empty fields, and prepares the record-level and daily datasets. The final builder uses the cleaned corpus and market CSV, adds New York time and trading-session information, and uses available parent-post titles. Original monthly submission CSVs may supplement missing parent titles.
+| Order | Script | Result |
+| --- | --- | --- |
+| 1 | `scripts/reddit_pipeline/filter.py` | Selects GME/GameStop-related text into `data/GameStopSubset/` |
+| 2 | `scripts/reddit_pipeline/merge.py` | Combines monthly files into `data/intermediate/gamestop_dataset.csv` |
+| 3 | `scripts/reddit_pipeline/check.py` | Cleans the merged data and writes `data/intermediate/gamestop_clean.csv` |
+| 4 | `scripts/market_data/download_prices.py` | Downloads GME prices into `data/intermediate/gme_prices.csv`; requires internet access |
+| 5 | `scripts/market_data/merges_prices.py` | Creates `data/intermediate/daily_reddit_gme.csv` for the extended EDA notebook |
+| 6 | `scripts/final_dataset/build_final.py` | Builds `data/final/reddit_final.csv` and `data/final/daily_final.csv` |
 
-For exact reproduction of the reported analysis, use the saved datasets and market prices rather than downloading new prices or rebuilding the corpus. The builder refuses to replace existing final files unless `--overwrite` is supplied. Earlier exploratory processing also includes `combine.py` and `merges_prices.py`.
+The optional `scripts/reddit_pipeline/combine.py` can run after filtering to produce `data/intermediate/reddit_daily.csv`, an earlier UTC daily summary. It is not an input to the final notebook.
+
+The final builder uses the cleaned corpus and market CSV, adds New York time and trading-session information, and uses available parent-post titles. Original monthly submission CSVs may supplement missing parent titles. These steps rebuild the corpus and market tables; the final notebook also needs the saved sampling and classification files listed in the download section.
+
+For exact reproduction of the reported analysis, use the saved datasets and market prices rather than downloading new prices or rebuilding the corpus. If using the supplied `gme_prices.csv`, skip the download command. The final builder refuses to replace existing final files unless `--overwrite` is supplied; earlier pipeline scripts can overwrite their generated CSVs.
 
 ## Research methodology
 
